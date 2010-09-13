@@ -1,3 +1,5 @@
+!http://www.refactoring-workbook.com/sites/default/files/pasta.jpg!
+
 Starting points for more information about reek:
 
     * Documentation: "rdoc on rubyforge":http://reek.rubyforge.org
