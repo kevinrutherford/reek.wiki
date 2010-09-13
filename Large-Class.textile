@@ -2,7 +2,7 @@ A Large Class is a class or module that has a large number of instance variables
 
 h2. Current Support in Reek
 
-Currently Large Class only reports classes having more than a configurable number of methods. This includes public, protected and private methods, but excludes methods inherited from superclasses or included modules.
+Currently Large Class reports classes having more than a configurable number of methods or instance variables. The method count includes public, protected and private methods, and excludes methods inherited from superclasses or included modules.
 
 h2. Configuration
 
@@ -10,10 +10,12 @@ Reek's Large Class detector supports the [[Basic Smell Options]], plus:
 
 |_. Option |_. Value |_. Effect |
 | @max_methods@ |  integer | The maximum number of methods allowed in a class before a warning is issued. Defaults to 25. |
+| @max_instance_variables@ |  integer | The maximum number of instance variables allowed in a class before a warning is issued. Defaults to 9. |
 
 Large Class's default configuration is currently:<pre><code>--- 
 LargeClass: 
   max_methods: 25
+  max_instance_variables: 9
   exclude: 
   - Array
   - Hash
