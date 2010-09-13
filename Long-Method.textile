@@ -11,4 +11,11 @@ Reek's Long Method detector supports the [[Basic Smell Options]], plus:
 |_. Option |_. Value |_. Effect |
 | @max_statements@ |  integer | The maximum number of statements allowed in a method before a warning is issued. Defaults to 5. |
 
+Long Method's default configuration is:<pre><code>---
+LongMethod: 
+  max_statements: 5
+  exclude: 
+  - initialize
+  enabled: true</code></pre>
+
 By default, @initialize@ is not checked for length; any class's constructor can be as long as necessary.
