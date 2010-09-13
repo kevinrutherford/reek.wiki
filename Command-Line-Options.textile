@@ -8,7 +8,8 @@ If the Ruby code you want to check is held in source files,, invoke Reek like th
 <pre><code>$ reek lib/*.rb</code></pre>
 But occasionally you may want to quickly check a code snippet without going to the trouble of creating a file to hold it. You can pass the snippet directly to Reek's standard input:
 <pre><code>$ echo "def x() true end" | reek
-x has the name 'x' (Uncommunicative Name)
+$stdin -- 1 warning:
+  x has the name 'x' (Uncommunicative Name)
 </code></pre>
 
 h2. Options
