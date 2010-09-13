@@ -1,0 +1,17 @@
+One way to drive quality into your code from the very beginning of a project is to run Reek as a part of your testing process. One way to do that would be to add a Reek rake task to your rakefile, to make it easy to run Reek on all your source files whenever you need to.
+
+But there's another way; a much more effective "Reek-driven" approach: add Reek expectations directly into your Rspec specs. Here's an example taken directly from Reek's own source code:
+<pre><code>
+require 'reek/spec'
+
+describe 'source code quality' do
+  Dir['lib/**/*.rb'].each do |path|
+    it "reports no smells in #{path}" do
+      File.new(path).should_not reek
+    end
+  end
+end
+</code></pre>
+By requiring reek/spec you gain access to the 'reek' matcher, which returns true if and only if Reek finds smells in your code. And if the test fails, the matcher produces an error message that includes details of all the smells it found.
+
+Reek's own source code runs at zero smells all of the time -- does yours?
