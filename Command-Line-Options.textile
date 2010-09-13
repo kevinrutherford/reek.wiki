@@ -1,23 +1,20 @@
-Reek is invoked using command-lines of the form:
+Execute Reek using command-lines of the form:
 <pre><code>$ reek [options] files...</code></pre>
-That is, the name of the tool (reek), optionally followed by any number of configuration switches, followed by any number of source file names.
+That is, the name of the tool (reek), optionally followed by any number of configuration switches, followed by any number of source file names. Execute
+<pre><code>$ reek --help</code></pre>
+to list details of the options available in your installed version of Reek.
 
-h2. Source Code
+h3. Telling Reek Which Code to Check
 
 If the Ruby code you want to check is held in source files,, invoke Reek like this:
 <pre><code>$ reek lib/*.rb</code></pre>
-But occasionally you may want to quickly check a code snippet without going to the trouble of creating a file to hold it. You can pass the snippet directly to Reek's standard input:
+More generally, if any command-line argument is a directory, Reek searches that directory and all sub-directories for Ruby source files. Thus
+<pre><code>$ reek lib</code></pre>
+would be equivalent to 
+<pre><code>$ reek lib/**/*.rb</code></pre>
+
+Occasionally you may want to quickly check a code snippet without going to the trouble of creating a file to hold it. You can pass the snippet directly to Reek's standard input:
 <pre><code>$ echo "def x() true end" | reek
 $stdin -- 1 warning:
   x has the name 'x' (Uncommunicative Name)
 </code></pre>
-
-h2. Options
-
-The Reek command-line tool has the following options:
-
-|_.Short form |_. Long form |_\2.Description |
-| -a | -<nop>-show-all -<nop>-no-show-all |\2. Show all smells, including those masked by [[Configuration Files]] (off by default) |
-| -h | -<nop>-help |\2. Show this message and exit |
-| -q | -<nop>-quiet |\2. Don't display the names of files that have no smells |
-|-v | -<nop>-version |\2. Display the version of Reek and exit |
