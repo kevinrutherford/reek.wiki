@@ -1,5 +1,7 @@
 Duplication occurs when two fragments of code look nearly identical, or when two fragments of code have nearly identical effects at some conceptual level.
 
+h2. Current Support in Reek
+
 Currently Duplication checks for repeated identical method calls within any one method definition. For example, the following method will report a warning:
 <pre><code>
 def double_thing()
