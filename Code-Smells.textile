@@ -4,7 +4,8 @@ Reek currently includes very naive checks for the following smells:
 
 * [[Attribute]] (since release *1.2.2*; disabled by default)
 * [[Class Variable]] (since release *1.2.1*)
-* [[Control Couple]]
+* [[Control Couple]], including
+** Boolean Parameter (since release *1.2.7*)
 * [[Data Clump]] (since release *1.1.3.15*)
 * [[Duplication]]
 * [[Irresponsible Module]] (since release *1.2.7*)
