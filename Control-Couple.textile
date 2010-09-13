@@ -20,3 +20,9 @@ h2. Current Support in Reek
 Currently Reek only reports a Control Couple when the parameter itself is the tested value (as in the example above).
 
 h2. Configuration
+
+@ControlCouple@'s default configuration is:
+<pre><code>
+---
+ControlCouple: 
+  enabled: true</code></pre>
