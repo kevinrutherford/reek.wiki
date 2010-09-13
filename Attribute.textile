@@ -1,5 +1,7 @@
 A class that publishes a getter or setter for an instance variable invites client classes to become too intimate with its inner workings, and in particular with its representation of state.
 
+h2. Current Support in Reek
+
 Currently this detector raises a warning for every @attr@, @attr_reader@, @attr_writer@ and @attr_accessor@ -- including those that are private.
 
 h2. Configuration
