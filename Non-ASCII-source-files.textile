@@ -3,8 +3,7 @@ Reek doesn't offer a direct way to specify that your source file is encoded as U
 The Reek gem includes the class "Reek::RakeTask":http://reek.rubyforge.org/rdoc/classes/Reek/RakeTask.html, which makes it easy to run Reek from a rakefile. And this task has an attribute <code>ruby_opts</code>, which is an array of strings to be passed as arguments directly to the Ruby interpreter. So you can use Reek to check for smells in non-ASCII files by adding something like this to your rakefile: <pre><code>require 'reek/rake_task'
 
 Reek::RakeTask.new('utf8_file') do |t|
-  t.source_files = 'my_utf8_file.rb'
-  t.ruby_opts = ['-Ku']
-end
-</code></pre>
+  t.source_files = "my_utf8_file.rb"
+  t.ruby_opts = ["-Ku"]
+end</code></pre>
 If this approach is inconvenient for you, consider raising a "ticket":http://github.com/kevinrutherford/reek/issues to request either a <code>-K</code> or a <code>--ruby-opts</code> command-line option.
