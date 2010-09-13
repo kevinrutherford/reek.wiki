@@ -30,11 +30,11 @@ A simple example would be the @quoted@ parameter in the following method:
 end</code></pre>
 To stop Reek reporting this smell, you might create a configuration file containing this: <pre><code>---
 ControlCouple: 
-  exceptions:
+  exclude:
   - write</code></pre>
 or this: <pre><code>---
 ControlCouple: 
-  exceptions:
+  exclude:
   - !ruby/regexp /write/</code></pre>
 
 h2. See Also
