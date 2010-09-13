@@ -4,17 +4,6 @@ Control Coupling is a kind of duplication, because the calling method already kn
 
 Control Coupling reduces the code's flexibility by creating a dependency between the caller and callee: any change to the possible values of the controlling parameter must be reflected on both sides of the call. A Control Couple also reveals a loss of simplicity: the called method probably has more than one responsibility, because it includes at least two different code paths.
 
-h2. Example
-
-A simple example would be the @quoted@ parameter in the following method:
-<pre><code>def write(quoted)
-  if quoted
-    write_quoted(@value)
-  else
-    puts @value
-  end
-end</code></pre>
-
 h2. Current Support in Reek
 
 Currently Reek only reports a Control Couple when the parameter itself is the tested value (as in the example above).
@@ -30,3 +19,22 @@ h2. Configuration
 @ControlCouple@'s default configuration is:<pre><code>---
 ControlCouple: 
   enabled: true</code></pre>
+
+h2. Example
+
+A simple example would be the @quoted@ parameter in the following method:
+<pre><code>def write(quoted)
+  if quoted
+    write_quoted(@value)
+  else
+    puts @value
+  end
+end</code></pre>
+To stop Reek reporting this smell, you might create a configuration file containing this: <pre><code>---
+ControlCouple: 
+  exceptions:
+  - write</code></pre>
+or <pre><code>---
+ControlCouple: 
+  exceptions:
+  - !ruby/regexp /write/</code></pre>
