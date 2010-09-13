@@ -9,7 +9,7 @@ Since release *1.2.7*, Reek's @--yaml@ option writes on $stdout a YAML dump of t
 | message | string | The message that would have been printed in a standard Reek report |
 | is_active | boolean | @false@ if the smell is masked by a config file; @true@ otherwise |
 
-All except the first of these fields are grouped into two hashes, @location@ and @smell@ (see the examples below). *Does that make sense, or would it be better as a single "flat" hash?*
+All of these fields are grouped into hashes @location@, @smell@ and @status@ (see the examples below).
 
 h2. Examples
 
