@@ -1,0 +1,3 @@
+A Nested Iterator occurs when a block contains another block.
+
+Nested Iterators reports failing methods only once.
