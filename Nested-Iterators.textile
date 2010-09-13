@@ -11,3 +11,5 @@ Nested Iterators supports only the [[Basic Smell Options]].
 Nested Iterators's default configuration is:<pre><code>---
 NestedIterators: 
   enabled: true</code></pre>
+
+(ie. enabled, with no exceptions).
