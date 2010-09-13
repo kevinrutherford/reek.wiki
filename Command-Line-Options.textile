@@ -18,12 +18,6 @@ The Reek command-line tool has the following options:
 
 |_.Short form |_. Long form |_\2.Description |
 | -a | -<nop>-show-all -<nop>-no-show-all |\2. Show all smells, including those masked by [[Configuration Files]] (off by default) |
-| -c | -<nop>-context-first |\2. Sort by context; sets the format string to "%m%c %w (%s)" (see -<nop>-format) |
-| -f | -<nop>-format&nbsp;FORMAT |\2. Specify the format of smell warnings. The (mandatory) FORMAT argument is the string to be used to report code smells, and may contain any combination of the following substitution codes: |
-|\2. &nbsp; | %c | Insert the smell's "context"; for example the name of the smelly method |
-|\2. &nbsp; | %m | Insert "(masked) " if this warning was masked by one or more [[Configuration Files]] |
-|\2. &nbsp; | %s | Insert the smell's name |
-|\2. &nbsp; | %w | Insert the warning message |
 | -h | -<nop>-help |\2. Show this message and exit |
-| -s | -<nop>-smell-first |\2. Sort by smell; sets the format string to "%m[%s] %c %w" (see -<nop>-format) |
+| -q | -<nop>-quiet |\2. Don't display the names of files that have no smells |
 |-v | -<nop>-version |\2. Display the version of Reek and exit |
