@@ -17,10 +17,4 @@ Currently Feature Envy reports any method that refers to self less often than it
 
 h2. Configuration
 
-Feature Envy supports only the [[Basic Smell Options]].
-
-Feature Envy's default configuration is:<pre><code>---
-FeatureEnvy: 
-  enabled: true</code></pre>
-
-(ie. enabled, with no exceptions).
+Feature Envy supports only the [[Basic Smell Options]]. The file @config/defaults.reek@ (shipped with the Reek gem) lists the default configuration settings for this smell.
