@@ -7,3 +7,10 @@ Currently Duplication checks for repeated identical method calls within any one 
 def double_thing()
   @other.thing + @other.thing
 end</code></pre>
+
+h2. Configuration
+
+Reek's Duplication detector currently offers the [[Basic Smell Option]], plus:
+
+|_. Option |_. Value |_. Effect |
+| @max_calls@ |  integer | The maximum number of duplicate calls allowed within a method. Defaults to 1. |
