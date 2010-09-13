@@ -10,7 +10,7 @@ Currently Reek only reports a Control Couple when a method parameter or block pa
 
 h2. Configuration
 
-ControCouple has the following configuration options:
+Control Couple has the following configuration options:
 
 |_. Option |_. Value |_. Effect |
 | @enabled@ |  Boolean | Determines whether the Control Couple smell detector is active. Defaults to @true@ |
@@ -41,4 +41,4 @@ ControlCouple:
 
 h2. See Also
 
-* RDoc for Reek's Control Couple detector: "http://reek.rubyforge.org/rdoc/classes/Reek/Smells/ControlCouple.html":http://reek.rubyforge.org/rdoc/classes/Reek/Smells/ControlCouple.html
+* RDoc: "http://reek.rubyforge.org/rdoc/classes/Reek/Smells/ControlCouple.html":http://reek.rubyforge.org/rdoc/classes/Reek/Smells/ControlCouple.html
