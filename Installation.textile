@@ -1,0 +1,16 @@
+Reek is available as a Ruby gem, hosted on "Rubyforge":http://rubyforge.org/projects/reek. So the simplest way to install the latest official release is:
+
+<pre>gem install reek</pre>
+
+This is a good time to get familiar with <code>--help</code>:
+
+<pre>reek --help</pre>
+
+h3. Building the Gem yourself
+
+Get Reek's latest source code from Git:
+
+<pre><code>git clone git://github.com/kevinrutherford/reek.git
+cd reek
+rake install_gem
+</code></pre>
