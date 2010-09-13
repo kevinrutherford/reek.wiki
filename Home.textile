@@ -1,3 +1,5 @@
+Welcome to the home of Reek, the code smell detector for Ruby!
+
 Reek is a tool that examines Ruby classes, modules and methods and reports any [[Code Smells]] it finds. Install it like this:
 
 <pre>
@@ -58,7 +60,7 @@ Reek integrates with many of your favourite tools:
 
 * Use Reek's [[Rake Task]] to easily add Reek to your Rakefile
 * Use <tt>Reek::Spec</tt> to add the <tt>should_not reek</tt> custom matcher to your Rspec examples
-* Reek is fully compliant with Ruby 1.8.6, 1.8.7 and 1.9.1
+* Reek is fully compliant with Ruby 1.8.6, 1.8.7 and [[Ruby 1.9]]
 
 h3. Dependencies
 
@@ -72,17 +74,12 @@ h2. Learn More
 
 Find out more about Reek from any of the following sources:
 
-* Browse the Reek documentation at http://wiki.github.com/kevinrutherford/reek
-* Browse the code or install the latest cutting-edge beta version from http://github.com/kevinrutherford/reek/tree
-* Read the code API at http://rdoc.info/projects/kevinrutherford/reek
-
+* [[Getting Started]] on this wiki
+* the Reek [[Mailing List]]
+* "Twitter":http://search.twitter.com/search?q=%23reek
+* "Stack Overflow":http://stackoverflow.com/questions/tagged/reek
 
 h2. I want to ...
-
-* join the Reek [[Mailing List]]
-* discuss Reek on Twitter => "#reek":http://search.twitter.com/search?q=%23reek
-
-or...
 
 * download the Reek gem => [[Installation]]
 * learn how to use Reek => [[Getting Started]]
@@ -96,7 +93,4 @@ or...
 * review Reek => "https://www.ohloh.net/p/reek":https://www.ohloh.net/p/reek
 * request a feature => "github":http://github.com/kevinrutherford/reek/issues
 * report a defect => "github":http://github.com/kevinrutherford/reek/issues
-* join the LinkedIn group => "http://www.linkedin.com/groups?gid=1884843":http://www.linkedin.com/groups?gid=1884843
 * contact the author => "http://github.com/kevinrutherford":http://github.com/kevinrutherford
-
-Welcome to the home of Reek, the code smell detector for Ruby!
