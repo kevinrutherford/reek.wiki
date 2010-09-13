@@ -11,10 +11,4 @@ Currently Utility Function will warn about any method that:
 
 h2. Configuration
 
-Utility Function supports only the [[Basic Smell Options]].
-
-Utility Function's default configuration is:<pre><code>---
-UtilityFunction: 
-  enabled: true</code></pre>
-
-(ie. enabled, with no exceptions).
+Utility Function supports only the [[Basic Smell Options]]. The file @config/defaults.reek@ (shipped with the Reek gem) lists the default configuration settings for this smell.
