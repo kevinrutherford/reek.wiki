@@ -2,11 +2,38 @@ Duplication occurs when two fragments of code look nearly identical, or when two
 
 h2. Current Support in Reek
 
-Currently Duplication checks for repeated identical method calls within any one method definition. For example, the following method will report a warning:
-<pre><code>
+Currently Duplication checks for repeated identical method calls within any one method definition.
+
+h2. Example
+
+Here's a very much simplified and contrived example. The following method will report a warning:
+
+<pre>
 def double_thing()
   @other.thing + @other.thing
-end</code></pre>
+end
+</pre>
+
+One quick approach to silence Reek would be to refactor the code thus:
+
+<pre>
+def double_thing()
+  thing = @other.thing
+  thing + thing
+end
+</pre>
+
+A slightly different approach would be to replace all calls of @double_thing@ by calls to @@other.double_thing@:
+
+<pre>
+class Other
+  def double_thing()
+    thing + thing
+  end
+end
+</pre>
+
+The approach you take will depend on balancing other factors in your code.
 
 h2. Configuration
 
