@@ -1,5 +1,4 @@
 The Reek gem provides a Rake task that runs reek on a set of source files. For example, if you include the following in your Rakefile:<pre><code>require 'reek/adapters/rake_task'
-
 Reek::RakeTask.new do |t|
   t.fail_on_error = false
 end</code></pre>This will create a task that can be run with commands such as:
