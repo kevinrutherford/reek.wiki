@@ -14,3 +14,13 @@ Feature Envy also affects the design's flexibility: A code fragment that is in t
 h2. Current Support in Reek
 
 Currently Feature Envy reports any method that refers to self less often than it refers to (ie. send messages to) some other object.
+
+h2. Configuration
+
+Feature Envy supports only the [[Basic Smell Options]].
+
+Feature Envy's default configuration is:<pre><code>---
+FeatureEnvy: 
+  enabled: true</code></pre>
+
+(ie. enabled, with no exceptions).
