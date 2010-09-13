@@ -14,3 +14,7 @@ Get Reek's latest source code from Git:
 cd reek
 rake install_gem
 </code></pre>
+
+h3. Older versions
+
+Reek's project page on Rubyforge ("http://rubyforge.org/projects/reek":http://rubyforge.org/projects/reek) lists all previous releases, in case you get nostalgic.
