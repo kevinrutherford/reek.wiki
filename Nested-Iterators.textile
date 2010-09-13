@@ -6,10 +6,4 @@ Nested Iterators reports failing methods only once.
 
 h2. Configuration
 
-Nested Iterators supports only the [[Basic Smell Options]].
-
-Nested Iterators's default configuration is:<pre><code>---
-NestedIterators: 
-  enabled: true</code></pre>
-
-(ie. enabled, with no exceptions).
+Nested Iterators supports only the [[Basic Smell Options]]. The file @config/defaults.reek@ (shipped with the Reek gem) lists the default configuration settings for this smell.
