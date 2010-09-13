@@ -1,4 +1,4 @@
-With the current version it's best to run Reek only on your @app/models@ folder, because it raises false positives against views and controllers.
+With current versions of Reek it's best to examine only on your @app/models@ folder, because it raises false positives against views and controllers.
 
 @params@ is a kind of DTO (data transfer object) close to the system boundary, and so its characteristics should be different than regular code. But Reek doesn't know that (yet); Reek thinks that all those @params[:something]@ calls are a problem, and reports them as smells.
 
