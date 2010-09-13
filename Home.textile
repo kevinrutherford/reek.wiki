@@ -11,6 +11,7 @@ or...
 * clone the latest source code => "git://github.com/kevinrutherford/reek.git":git://github.com/kevinrutherford/reek.git
 
 or...
+* discuss Reek => "#reek":http://search.twitter.com/search?q=#reek
 * review Reek => "https://www.ohloh.net/p/reek":https://www.ohloh.net/p/reek
 * request a feature => "http://kevinrutherford.lighthouseapp.com/projects/24596-reek/overview":http://kevinrutherford.lighthouseapp.com/projects/24596-reek/overview
 * report a defect => "http://kevinrutherford.lighthouseapp.com/projects/24596-reek/overview":http://kevinrutherford.lighthouseapp.com/projects/24596-reek/overview
