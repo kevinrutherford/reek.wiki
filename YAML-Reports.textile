@@ -17,7 +17,6 @@ h2. Examples
 
 <pre>
 - !ruby/object:Reek::SmellWarning 
-  is_masked: false
   location: 
     source: spec/samples/masked/dirty.rb
     lines: 
@@ -30,13 +29,14 @@ h2. Examples
     occurrences: 2
     call: puts(@s.title)
     message: calls puts(@s.title) twice
+  status:
+    is_active: true
 </pre>
 
 [[Nested Iterators]]:
 
 <pre>
 - !ruby/object:Reek::SmellWarning 
-  is_masked: false
   location: 
     source: spec/samples/masked/dirty.rb
     lines: 
@@ -47,13 +47,14 @@ h2. Examples
     subclass: ""
     depth: 2
     message: contains iterators nested 2 deep
+  status:
+    is_active: true
 </pre>
 
 [[Uncommunicative Name]]:
 
 <pre>
 - !ruby/object:Reek::SmellWarning 
-  is_masked: true
   location: 
     source: spec/samples/masked/dirty.rb
     lines: 
@@ -64,13 +65,14 @@ h2. Examples
     subclass: UncommunicativeMethodName
     method_name: a
     message: has the name 'a'
+  status:
+    is_active: false
 </pre>
 
 [[Uncommunicative Name]]:
 
 <pre>
 - !ruby/object:Reek::SmellWarning 
-  is_masked: true
   location: 
     source: spec/samples/masked/dirty.rb
     lines: 
@@ -81,13 +83,14 @@ h2. Examples
     subclass: UncommunicativeVariableName
     variable_name: x
     message: has the variable name 'x'
+  status:
+    is_active: true
 </pre>
 
 [[Control Couple]]:
 
 <pre>
 - !ruby/object:Reek::SmellWarning 
-  is_masked: false
   location: 
     source: $stdin
     lines: 
@@ -98,4 +101,6 @@ h2. Examples
     subclass: BooleanParameter
     parameter: arg
     message: has boolean parameter 'arg'
+  status:
+    is_active: true
 </pre>
