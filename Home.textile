@@ -1,6 +1,11 @@
-!>http://www.refactoring-workbook.com/sites/default/files/reek-logo-large.jpg!
+!http://www.refactoring-workbook.com/sites/default/files/reek-logo-large.jpg!
 
-Starting points for more information about reek:
+Welcome to the home of Reek, the code smell detector for Ruby!
 
-    * Documentation: "rdoc on rubyforge":http://reek.rubyforge.org
-    * Bugs & feature suggestions: see the "project page on Lighthouse":http://kevinrutherford.lighthouseapp.com/projects/24596-reek/overview
+h2. Starting Points
+
+* Learn how to use Reek: browse this wiki
+* Browse the API: see Reek's "rdoc":http://reek.rubyforge.org
+* Report a defect: see the "project page on Lighthouse":http://kevinrutherford.lighthouseapp.com/projects/24596-reek/overview
+* Request a feature: see the "project page on Lighthouse":http://kevinrutherford.lighthouseapp.com/projects/24596-reek/overview
+* For anything else: send a message to "Kevin Rutherford":http://github.com/kevinrutherford
