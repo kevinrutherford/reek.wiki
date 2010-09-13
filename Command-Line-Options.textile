@@ -16,8 +16,8 @@ h2. Options
 
 The Reek command-line tool has the following options:
 
-| -h | -<nop>-help | Show this message |
+| -h | -<nop>-help | Show this message and exit |
 | -f | -<nop>-format FORMAT | Specify the format of smell warnings |
 | -c | -<nop>-context-first | Sort by context; sets the format string to "%c %w (%s)" |
 | -s | -<nop>-smell-first | Sort by smell; sets the format string to "[%s] %c %w" |
-|-v | -<nop>-version | Show version |
+|-v | -<nop>-version | Display the version of Reek and exit |
