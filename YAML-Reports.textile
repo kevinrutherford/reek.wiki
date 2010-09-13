@@ -9,7 +9,7 @@ Since release *1.2.7*, Reek's @--yaml@ option writes on $stdout a YAML dump of t
 | subclass | string | This smell's subclass within the above class |
 | message | string | The message that would have been printed in a standard Reek report |
 
-All except the first of these fields are grouped into two hashes, @location@ and @smell@. *Does that make sense, or would it be better as a single "flat" hash?*
+All except the first of these fields are grouped into two hashes, @location@ and @smell@ (see the examples below). *Does that make sense, or would it be better as a single "flat" hash?*
 
 h2. Examples
 
