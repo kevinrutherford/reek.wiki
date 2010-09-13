@@ -1,3 +1,5 @@
 A Long Parameter List occurs when a method has more than one or two parameters, or when a method yields more than one or two objects to an associated block.
 
+h2. Current Support in Reek
+
 Currently Long Parameter List reports any method with more than 3 parameters.
