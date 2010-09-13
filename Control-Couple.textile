@@ -10,7 +10,7 @@ Currently Reek only reports a Control Couple when a method parameter or block pa
 
 h2. Configuration
 
-Control Couple has the following configuration options:
+Control Couple supports only the [[Basic Smell Options]].
 
 |_. Option |_. Value |_. Effect |
 | @enabled@ |  Boolean | Determines whether the Control Couple smell detector is active. Defaults to @true@ |
