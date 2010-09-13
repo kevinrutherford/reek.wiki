@@ -1,0 +1,69 @@
+This page shows the current status of Reek's compatibility with Ruby 1.9; it will be regularly updated as we gradually fix the ooutstanding issues.
+
+h3. v1.1.3.12
+
+All of the Cucumber acceptance tests pass:
+
+<pre><code>$ reek --version
+reek 1.1.3.12
+$ multiruby -S rake test:features
+
+# [...]
+
+TOTAL RESULT = 0 failures out of 3
+
+Passed: 1.8.6-p369, 1.9.1-p243, 1.8.7-p174</code></pre>
+
+All of Reek's own quality tests pass on 1.9.1, but they fail under 1.8.6 due to reliance on the new @File#lines@ method:
+
+<pre><code>$ multiruby -S rake test:quality
+
+VERSION = 1.8.6-p369
+CMD     = ~/.multiruby/install/1.8.6-p369/bin/ruby -S rake test:quality
+
+(in /home/kevin/Working/git/reek)
+.FFFFFFFFFFFFFFFFF
+
+1)
+NoMethodError in 'Reek source code lib/reek/yield_call_context.rb contains no references from the nucleus out to the adapters'
+undefined method `lines' for #<File:lib/reek/yield_call_context.rb>
+./spec/quality/reek_source_spec.rb:11:
+
+# [etc]
+
+18 examples, 17 failures
+rake aborted!
+Command /home/kevin/.multiruby/install/1.8.6-p369/bin/ruby -Ilib -I"/home/kevin/.multiruby/install/1.8.6-p369/lib/ruby/gems/1.8/gems/rspec-1.2.8/lib"  "/home/kevin/.multiruby/install/1.8.6-p369/lib/ruby/gems/1.8/gems/rspec-1.2.8/bin/spec" "spec/quality/reek_source_spec.rb"  failed
+
+(See full trace by running task with --trace)
+
+RESULT = 256
+
+VERSION = 1.8.7-p174
+CMD     = ~/.multiruby/install/1.8.7-p174/bin/ruby -S rake test:quality
+
+(in /home/kevin/Working/git/reek)
+..................
+
+Finished in 0.917668 seconds
+
+18 examples, 0 failures
+
+RESULT = 0
+
+VERSION = 1.9.1-p243
+CMD     = ~/.multiruby/install/1.9.1-p243/bin/ruby -S rake test:quality
+
+(in /home/kevin/Working/git/reek)
+..................
+
+Finished in 0.97867662 seconds
+
+18 examples, 0 failures
+
+RESULT = 0
+
+TOTAL RESULT = 1 failures out of 3
+
+Passed: 1.9.1-p243, 1.8.7-p174
+Failed: 1.8.6-p369</code></pre>
