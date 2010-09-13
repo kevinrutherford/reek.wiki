@@ -32,7 +32,3 @@ or this: <pre><code>---
 ControlCouple: 
   exclude:
   - !ruby/regexp /write/</code></pre>
-
-h2. See Also
-
-* RDoc: "http://reek.rubyforge.org/rdoc/classes/Reek/Smells/ControlCouple.html":http://reek.rubyforge.org/rdoc/classes/Reek/Smells/ControlCouple.html
