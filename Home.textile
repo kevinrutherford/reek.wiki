@@ -2,6 +2,11 @@
 
 h2. I want to ...
 
+* join the Reek mail group => "http://groups.google.com/group/ruby-reek":http://groups.google.com/group/ruby-reek
+* discuss Reek on Twitter => "#reek":http://search.twitter.com/search?q=#reek
+
+or...
+
 * download the Reek gem => [[Installation]]
 * learn how to use Reek => [[Getting Started]]
 * browse the API => "http://reek.rubyforge.org/rdoc/":http://reek.rubyforge.org/rdoc/
@@ -11,7 +16,6 @@ or...
 * clone the latest source code => "git://github.com/kevinrutherford/reek.git":git://github.com/kevinrutherford/reek.git
 
 or...
-* discuss Reek => "#reek":http://search.twitter.com/search?q=#reek
 * review Reek => "https://www.ohloh.net/p/reek":https://www.ohloh.net/p/reek
 * request a feature => "github":http://github.com/kevinrutherford/reek/issues
 * report a defect => "github":http://github.com/kevinrutherford/reek/issues
