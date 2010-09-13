@@ -11,13 +11,13 @@ Reek currently includes very naive checks for the following smells:
 * [[Large Class]]
 * [[Long Method]]
 * [[Long Parameter List]]
-* Low Cohesion, including
+* Low Cohesion (since release *1.2.7*), including
 ** [[Feature Envy]]
 ** [[Utility Function]]
 * [[Nested Iterators]]
 * [[Simulated Polymorphism]] (since release *1.1.3.14*)
 * [[Uncommunicative Name]], including
-** Uncommunicative Method Name
-** Uncommunicative Module Name
-** Uncommunicative Parameter Name
-** Uncommunicative Variable Name
+** Uncommunicative Method Name (since release *1.2.7*)
+** Uncommunicative Module Name (since release *1.2.7*)
+** Uncommunicative Parameter Name (since release *1.2.7*)
+** Uncommunicative Variable Name (since release *1.2.7*)
