@@ -1,0 +1,1 @@
+The exact behaviour of Reek's code smell detectors can be configured by placing YAML files among your source files. See the relevant wiki page for details of the configuraion options for each of the detected [[Code Smells]].
