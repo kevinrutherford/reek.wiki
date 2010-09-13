@@ -1,3 +1,5 @@
+Smells are indicators of where your code might be hard to read, maintain or evolve, rather than things that are specifically _wrong_. Naturally this means that Reek is looking towards your code's future (and that can make its reports seem somewhat subjective, of course).
+
 Reek currently includes very naive checks for the following smells:
 
 * [[Control Couple]]
