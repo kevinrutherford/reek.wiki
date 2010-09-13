@@ -1,0 +1,20 @@
+Every smell detector in Reek offers at least the following configuration options:
+
+|_. Option |_. Value |_. Effect |
+| @enabled@ |  Boolean | Determines whether the smell detector is active. Defaults to @true@ |
+| @exceptions@ | an array of strings or regular expressions | Ignores any context whose full description (see <strong>%c</strong> in [[Command-Line Options]]) matches any element of this array. See @config/defaults.reek@ for the specific default exceptions to each smell. |
+
+ControCouple's default configuration is:<pre><code>---
+ControlCouple: 
+  enabled: true</code></pre>
+
+h2. Example
+
+To stop Reek reporting smells in any method called @write@ you might create a configuration file containing this: <pre><code>---
+ControlCouple: 
+  exceptions:
+  - write</code></pre>
+or this: <pre><code>---
+ControlCouple: 
+  exceptions:
+  - !ruby/regexp /write/</code></pre>
