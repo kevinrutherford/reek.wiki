@@ -1,3 +1,5 @@
+<div style="float:right; margin: 0 0 0.5em 1em"><a href="http://www.amazon.com/Refactoring-Ruby-William-C-Wake/dp/0321545044/"><img src="http://www.refactoringinruby.info/images/cover.jpg" width="200" style="border: 1px solid silver"/></a></div>
+
 Welcome to the home of Reek, the code smell detector for Ruby!
 
 Reek is a tool that examines Ruby classes, modules and methods and reports any [[Code Smells]] it finds. Install it like this:
