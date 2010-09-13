@@ -22,9 +22,7 @@ end
 </code></pre>
 
 Now point Reek at the file to get a smell report:
-
-<pre><code>
-$ reek csv_writer.rb
+<pre><code>$ reek csv_writer.rb
 CsvWriter#write_line calls fields.length multiple times (Duplication)
 CsvWriter#write_line has approx 6 statements (Long Method)
 CsvWriter#write_line/block has the variable name 'i' (Uncommunicative Name)
