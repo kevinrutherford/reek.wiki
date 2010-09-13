@@ -78,7 +78,7 @@ Find out more about Reek from any of the following sources:
 
 * [[Getting Started]] on this wiki
 * the Reek [[Mailing List]]
-* follow "@rubyreek":http://search.twitter.com/rubyreek on twitter
+* follow "@rubyreek":http://twitter.com/rubyreek on twitter
 * "Stack Overflow":http://stackoverflow.com/questions/tagged/reek
 
 h2. I want to ...
