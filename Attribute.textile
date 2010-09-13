@@ -1,3 +1,7 @@
 A class that publishes a getter or setter for an instance variable invites client classes to become too intimate with its inner workings, and in particular with its representation of state.
 
 Currently this detector raises a warning for every @attr@, @attr_reader@, @attr_writer@ and @attr_accessor@ -- including those that are private.
+
+h2. Configuration
+
+Attribute supports only the [[Basic Smell Options]]. The file @config/defaults.reek@ (shipped with the Reek gem) lists the default configuration settings for this smell detector.
