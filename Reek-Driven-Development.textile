@@ -13,3 +13,5 @@ end</code></pre>
 By requiring "reek/spec":http://reek.rubyforge.org/rdoc/classes/Reek/Spec.html you gain access to the 'reek' matcher, which returns true if and only if Reek finds smells in your code. And if the test fails, the matcher produces an error message that includes details of all the smells it found.
 
 Reek's own source code runs at zero smells all of the time -- does yours?
+
+[Credits: "Ashley Moran":http://github.com/ashleymoran had the original idea for <code>should_not reek</code>.]
