@@ -13,8 +13,8 @@ or...
 or...
 * discuss Reek => "#reek":http://search.twitter.com/search?q=#reek
 * review Reek => "https://www.ohloh.net/p/reek":https://www.ohloh.net/p/reek
-* request a feature => "github issues":http://github.com/kevinrutherford/reek/issues
-* report a defect => "github issues":http://github.com/kevinrutherford/reek/issues
+* request a feature => "github":http://github.com/kevinrutherford/reek/issues
+* report a defect => "github":http://github.com/kevinrutherford/reek/issues
 * join the LinkedIn group => "http://www.linkedin.com/groups?gid=1884843":http://www.linkedin.com/groups?gid=1884843
 * contact the author => "http://github.com/kevinrutherford":http://github.com/kevinrutherford
 
