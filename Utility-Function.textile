@@ -1,0 +1,8 @@
+A Utility Function is any instance method that has no dependency on the state of the instance.
+
+Currently Utility Function will warn about any method that:
+* is non-empty
+* does not override an inherited method
+* calls at least one method on another object
+* doesn't use any of self's instance variables
+* doesn't use any of self's methods
