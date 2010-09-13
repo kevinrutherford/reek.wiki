@@ -34,7 +34,7 @@ To stop Reek reporting this smell, you might create a configuration file contain
 ControlCouple: 
   exceptions:
   - write</code></pre>
-or <pre><code>---
+or this: <pre><code>---
 ControlCouple: 
   exceptions:
   - !ruby/regexp /write/</code></pre>
