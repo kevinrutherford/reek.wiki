@@ -1,0 +1,90 @@
+Reek's @--yaml@ option replaces the standard report by a YAML dump of the smells found. Each reported smell has a number of standard fields and a number of fields that are specific to the smell's type. The common fields are as follows:
+
+h2. Examples
+
+[[Duplication]]:
+
+<pre>
+      - !ruby/object:Reek::SmellWarning 
+        is_masked: false
+        location: 
+          lines: 
+          - 5
+          - 7
+          context: Dirty#a
+          source: spec/samples/masked/dirty.rb
+        smell: 
+          class: Duplication
+          occurrences: 2
+          subclass: DuplicateMethodCall
+          call: puts(@s.title)
+          message: calls puts(@s.title) twice
+</pre>
+
+[[Nested Iterators]]:
+
+<pre>
+      - !ruby/object:Reek::SmellWarning 
+        is_masked: false
+        location: 
+          lines: 
+          - 5
+          context: Dirty#a
+          source: spec/samples/masked/dirty.rb
+        smell: 
+          class: NestedIterators
+          depth: 2
+          subclass: ""
+          message: contains iterators nested 2 deep
+</pre>
+
+[[Uncommunicative Name]]:
+
+<pre>
+      - !ruby/object:Reek::SmellWarning 
+        is_masked: true
+        location: 
+          lines: 
+          - 3
+          context: Dirty#a
+          source: spec/samples/masked/dirty.rb
+        smell: 
+          method_name: a
+          class: UncommunicativeName
+          subclass: UncommunicativeMethodName
+          message: has the name 'a'
+</pre>
+
+[[Uncommunicative Name]]:
+
+<pre>
+      - !ruby/object:Reek::SmellWarning 
+        is_masked: true
+        location: 
+          lines: 
+          - 5
+          context: Dirty#a
+          source: spec/samples/masked/dirty.rb
+        smell: 
+          class: UncommunicativeName
+          subclass: UncommunicativeVariableName
+          variable_name: x
+          message: has the variable name 'x'
+</pre>
+
+[[Control Couple]]:
+
+<pre>
+      - !ruby/object:Reek::SmellWarning 
+        is_masked: false
+        location: 
+          lines: 
+          - 2
+          context: Turn#fred
+          source: $stdin
+        smell: 
+          parameter: arg
+          class: ControlCouple
+          subclass: BooleanParameter
+          message: has boolean parameter arg
+</pre>
