@@ -21,6 +21,12 @@ Currently Reek only reports a Control Couple when the parameter itself is the te
 
 h2. Configuration
 
+@ControlCouple@ has the following configuration options:
+
+| _. Option | _. Value | _. Effect |
+| @enabled@ |  Boolean | Determines whether the smell detector is active. Defaults to @true@ |
+| @exceptions@ | an array of strings or regular expressions | Ignores any context whose full description (see <strong>%c</strong> in [[Command-Line Options]]) matches any element of this array. Defaults to empty, which means that Reek will report every Control Couple it finds. |
+
 @ControlCouple@'s default configuration is:<pre><code>---
 ControlCouple: 
   enabled: true</code></pre>
