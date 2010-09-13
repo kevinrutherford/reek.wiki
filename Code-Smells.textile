@@ -1,0 +1,11 @@
+Reek currently includes very naive checks for the following smells:
+
+* Long Method
+* Large Class
+* Feature Envy
+* Uncommunicative Name
+* Long Parameter List
+* Utility Function
+* Nested Iterators
+* Control Couple
+* Duplication
