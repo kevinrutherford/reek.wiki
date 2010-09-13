@@ -28,7 +28,7 @@ end
 
 By requiring "reek/spec":http://reek.rubyforge.org/rdoc/classes/Reek/Spec.html you gain access to the 'reek' matcher, which returns true if and only if Reek finds smells in your code. And if the test fails, the matcher produces an error message that includes details of all the smells it found.
 
-Note: if you're on ruby 1.9 you should include Reek::Spec in the configuration block like so,
+Note: if you're on ruby 1.9  and RSpec2 you should include Reek::Spec in the configuration block like so,
 
 <pre>
 RSpec.configure do |c|
