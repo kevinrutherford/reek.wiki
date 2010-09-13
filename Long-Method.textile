@@ -1,0 +1,3 @@
+A Long Method is any method that has a large number of lines.
+
+Currently LongMethod reports any method with more than 5 statements.
