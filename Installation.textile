@@ -2,9 +2,7 @@ Reek is available as a Ruby gem, hosted on "Rubyforge":http://rubyforge.org/proj
 
 <pre>gem install reek</pre>
 
-This is a good time to get familiar with <code>--help</code>:
-
-<pre>reek --help</pre>
+This is a good time to get familiar with Reek's [[Command-Line Options]].
 
 h3. Building the Gem yourself
 
