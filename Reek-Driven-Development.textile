@@ -3,7 +3,7 @@ Reek's own source code runs at zero smells all of the time -- does yours?
 h2. rake
 
 One way to drive quality into your code from the very beginning of a project is to run Reek as a part of your testing process. For example, you could do that by adding a [[Rake Task]] to your rakefile, which will make it easy to run Reek on all your source files whenever you need to.
-<pre><code>require 'reek/rake_task'
+<pre><code>require 'reek/adapters/rake_task'
 
 Reek::RakeTask.new do |t|
   t.fail_on_error = true
