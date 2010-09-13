@@ -1,4 +1,4 @@
-The exact behaviour of Reek's code smell detectors can be configured by placing YAML files among your source files. See the relevant wiki page for details of the configuration options for each of the detected [[Code Smells]].
+The behaviour of Reek's code smell detectors can be configured by placing YAML files among your source files. See the relevant wiki page for details of the configuration options for each of the detected [[Code Smells]].
 
 Before examining each source file, Reek initializes its smell detectors using the file @config/defaults.reek@ as installed by the Reek gem. Reek then overlays this initial configuration by loading up all files called @*.reek@ found anywhere on the source file's full path. Configuration files are overlaid in the order of "furthest away" first.
 
