@@ -1,4 +1,4 @@
-One way to drive quality into your code from the very beginning of a project is to run Reek as a part of your testing process. One way to do that would be to add a Reek rake task to your rakefile, to make it easy to run Reek on all your source files whenever you need to.
+One way to drive quality into your code from the very beginning of a project is to run Reek as a part of your testing process. For example, you could do that by adding a Reek rake task to your rakefile, to make it easy to run Reek on all your source files whenever you need to.
 
 But there's another way; a much more effective "Reek-driven" approach: add Reek expectations directly into your Rspec specs. Here's an example taken directly from Reek's own source code:
 <pre><code>require 'reek/spec'
