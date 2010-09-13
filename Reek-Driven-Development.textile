@@ -10,7 +10,6 @@ Reek::RakeTask.new do |t|
   t.verbose = false
   t.source_files = 'lib/**/*.rb'
 end</code></pre>
-
 Now the command <code>rake reek</code> will run reek on your source code (and in this case, it fails if it finds any smells).
 
 h2. reek/spec
