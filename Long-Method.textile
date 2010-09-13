@@ -3,3 +3,10 @@ A Long Method is any method that has a large number of lines.
 h2. Current Support in Reek
 
 Currently Long Method reports any method with more than 5 statements.
+
+h2. Configuration
+
+Reek's Long Method detector supports the [[Basic Smell Options]], plus:
+
+|_. Option |_. Value |_. Effect |
+| @max_statements@ |  integer | The maximum number of statements allowed in a method before a warning is issued. Defaults to 5. |
