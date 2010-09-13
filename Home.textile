@@ -1,1 +1,4 @@
-Welcome to the reek wiki!
+Starting points for more information about reek:
+
+    * Documentation: http://reek.rubyforge.org
+    * Bugs & feature suggestions: http://rubyforge.org/projects/reek
