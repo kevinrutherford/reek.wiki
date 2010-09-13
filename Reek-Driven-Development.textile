@@ -2,7 +2,7 @@ Reek's own source code runs at zero smells all of the time -- does yours?
 
 h2. rake
 
-One way to drive quality into your code from the very beginning of a project is to run Reek as a part of your testing process. For example, you could do that by adding a Reek rake task to your rakefile, to make it easy to run Reek on all your source files whenever you need to.
+One way to drive quality into your code from the very beginning of a project is to run Reek as a part of your testing process. For example, you could do that by adding a "Reek rake task":http://reek.rubyforge.org/rdoc/classes/Reek/RakeTask.html to your rakefile, to make it easy to run Reek on all your source files whenever you need to.
 <pre><code>require 'reek/rake_task'
 
 Reek::RakeTask.new do |t|
@@ -22,3 +22,10 @@ end</code></pre>
 By requiring "reek/spec":http://reek.rubyforge.org/rdoc/classes/Reek/Spec.html you gain access to the 'reek' matcher, which returns true if and only if Reek finds smells in your code. And if the test fails, the matcher produces an error message that includes details of all the smells it found.
 
 [Credits: "Ashley Moran":http://github.com/ashleymoran had the original idea for <code>should_not reek</code>.]
+
+h2. assert
+
+If you're not yet into BDD with Rspec, you can still gain the benefits of Reek-driven development using assertions:
+<pre><code>assert !Myclass.to_source.smelly?</code></pre>
+or
+<pre><code>assert !Dir['lib/**/*.rb'].to_source.smelly?</code></pre>
