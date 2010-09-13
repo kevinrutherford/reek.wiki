@@ -1,3 +1,5 @@
 A Nested Iterator occurs when a block contains another block.
 
+h2. Current Support in Reek
+
 Nested Iterators reports failing methods only once.
