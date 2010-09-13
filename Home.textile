@@ -1,4 +1,4 @@
-Reek is a tool that examines Ruby classes, modules and methods and reports any code smells it finds. Install it like this:
+Reek is a tool that examines Ruby classes, modules and methods and reports any [[Code Smells]] it finds. Install it like this:
 
 <pre>
 gem install reek
@@ -50,25 +50,13 @@ CsvWriter#write_line/block has the variable name 'i' (Uncommunicative Name)
 
 h2. Features
 
-Reek currently includes checks for some aspects of the following smells:
-
-* {Control Couple}[http://wiki.github.com/kevinrutherford/reek/control-couple]
-* {Data Clump}[http://wiki.github.com/kevinrutherford/reek/data-clump]
-* {Feature Envy}[http://wiki.github.com/kevinrutherford/reek/feature-envy]
-* {Large Class}[http://wiki.github.com/kevinrutherford/reek/large-class]
-* {Long Method}[http://wiki.github.com/kevinrutherford/reek/long-method]
-* {Long Parameter List}[http://wiki.github.com/kevinrutherford/reek/long-parameter-list]
-* {Simulated Polymorphism}[http://wiki.github.com/kevinrutherford/reek/simulated-polymorphism]
-* {Uncommunicative Name}[http://wiki.github.com/kevinrutherford/reek/uncommunicative-name]
-
-...and more. See the Reek wiki[http://wiki.github.com/kevinrutherford/reek/code-smells]
-for up to date details of exactly what Reek will check in your code.
+Reek currently includes checks for some aspects of [[Control Couple]], [[Data Clump]], [[Feature Envy]], [[Large Class]], [[Long Method]], [[Long Parameter List]], [[Simulated Polymorphism]], [[Uncommunicative Name]] and more. See the [[Code Smells]] for up to date details of exactly what Reek will check in your code.
 
 h3. Tool Integration
 
 Reek integrates with many of your favourite tools:
 
-* Use <tt>Reek::RakeTask</tt> to easily add Reek to your Rakefile
+* Use Reek's [[Rake Task]] to easily add Reek to your Rakefile
 * Use <tt>Reek::Spec</tt> to add the <tt>should_not reek</tt> custom matcher to your Rspec examples
 * Reek is fully compliant with Ruby 1.8.6, 1.8.7 and 1.9.1
 
