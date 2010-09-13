@@ -1,0 +1,3 @@
+With the current version it's best to run Reek only on your @app/models@ folder, because it raises false positives against views and controllers.
+
+params is a kind of DTO (data transfer object) close to the system boundary, and so its characteristics should be different than regular code. But Reek doesn't know that (yet). I plan to improve Reek in the near future so that it plays better with Rails. For now though, your best bet is to restrict it to looking at `app/models` (and maybe @app/helpers@ and @lib@).
