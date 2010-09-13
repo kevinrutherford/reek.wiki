@@ -1,7 +1,5 @@
 !http://www.refactoring-workbook.com/sites/default/files/reek-logo-large.jpg!
 
-Welcome to the home of Reek, the code smell detector for Ruby!
-
 h2. Starting Points
 
 * Learn how to use Reek: browse this wiki
@@ -9,3 +7,5 @@ h2. Starting Points
 * Report a defect: see the "project page on Lighthouse":http://kevinrutherford.lighthouseapp.com/projects/24596-reek/overview
 * Request a feature: see the "project page on Lighthouse":http://kevinrutherford.lighthouseapp.com/projects/24596-reek/overview
 * For anything else: send a message to "Kevin Rutherford":http://github.com/kevinrutherford
+
+Welcome to the home of Reek, the code smell detector for Ruby!
