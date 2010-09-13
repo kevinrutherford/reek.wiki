@@ -22,12 +22,3 @@ end</code></pre>
 By requiring "reek/spec":http://reek.rubyforge.org/rdoc/classes/Reek/Spec.html you gain access to the 'reek' matcher, which returns true if and only if Reek finds smells in your code. And if the test fails, the matcher produces an error message that includes details of all the smells it found.
 
 [Credits: "Ashley Moran":http://github.com/ashleymoran had the original idea for <code>should_not reek</code>.]
-
-h3. spec_helper.rb
-
-A quick and easy way to get <code>reek/spec</code> into your specs is to add the following to your <code>spec_helper.rb</code>:
-<pre><code>require 'reek/spec'
-
-Spec::Runner.configure do |config|
-  config.include(Reek::Spec)
-end</code></pre>
