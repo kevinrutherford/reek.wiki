@@ -10,3 +10,13 @@ Reek's Large Class detector supports the [[Basic Smell Options]], plus:
 
 |_. Option |_. Value |_. Effect |
 | @max_methods@ |  integer | The maximum number of methods allowed in a class before a warning is issued. Defaults to 25. |
+
+Large Class's default configuration is currently:<pre><code>--- 
+LargeClass: 
+  max_methods: 25
+  exclude: 
+  - Array
+  - Hash
+  - Module
+  - String
+  enabled: true</code></pre>
