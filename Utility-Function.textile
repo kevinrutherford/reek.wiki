@@ -8,3 +8,13 @@ Currently Utility Function will warn about any method that:
 * calls at least one method on another object
 * doesn't use any of self's instance variables
 * doesn't use any of self's methods
+
+h2. Configuration
+
+Utility Function supports only the [[Basic Smell Options]].
+
+Utility Function's default configuration is:<pre><code>---
+UtilityFunction: 
+  enabled: true</code></pre>
+
+(ie. enabled, with no exceptions).
