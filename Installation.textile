@@ -1,4 +1,4 @@
-Reek is available as a Ruby gem, hosted on "Rubyforge":http://rubyforge.org/projects/reek. So the simplest way to install the latest official release is:
+Reek is available as a Ruby gem, hosted on both "GemCutter":http://gemcutter.org/gems/reek and "Rubyforge":http://rubyforge.org/projects/reek. So the simplest way to install the latest official release is:
 
 <pre>gem install reek</pre>
 
