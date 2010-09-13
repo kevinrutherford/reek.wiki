@@ -4,7 +4,7 @@ For full details see the API documentation at "rdoc.info":http://rdoc.info/proje
 
 h2. Example
 
-Here's a script that finds all [[Class Variable]]s and prints their names:
+Here's a script that finds all [[Class Variable]] smells in a project and prints their names:
 
 <pre>
 #! /usr/bin/ruby
