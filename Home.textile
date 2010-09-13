@@ -3,7 +3,7 @@
 h2. I want to ...
 
 * join the Reek [[Mailing List]]
-* discuss Reek on Twitter => "#reek":http://search.twitter.com/search?q=#reek
+* discuss Reek on Twitter => "#reek":http://search.twitter.com/search?q=%23reek
 
 or...
 
