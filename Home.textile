@@ -2,7 +2,7 @@
 
 h2. I want to ...
 
-* join the Reek mail group => "http://groups.google.com/group/ruby-reek":http://groups.google.com/group/ruby-reek
+* join the Reek [[Mailing List]]
 * discuss Reek on Twitter => "#reek":http://search.twitter.com/search?q=#reek
 
 or...
