@@ -9,7 +9,7 @@ Currently Reek looks for a group of two or more parameters with the same names t
 
 h2. Configuration
 
-Reek's Dat Clump detector currently offers the [[Basic Smell Options]], plus:
+Reek's Data Clump detector currently offers the [[Basic Smell Options]], plus:
 
 |_. Option |_. Value |_. Effect |
 | @max_copies@ |  integer | The maximum number of methods that are permitted to take the same group of parameters. Defaults to 2. |
