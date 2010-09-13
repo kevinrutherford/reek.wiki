@@ -10,13 +10,7 @@ Currently Reek only reports a Control Couple when a method parameter or block pa
 
 h2. Configuration
 
-Control Couple supports only the [[Basic Smell Options]].
-
-Control Couple's default configuration is:<pre><code>---
-ControlCouple: 
-  enabled: true</code></pre>
-
-(ie. enabled, with no exceptions).
+Control Couple supports only the [[Basic Smell Options]]. The file @config/defaults.reek@ (shipped with the Reek gem) lists the default configuration settings for this smell.
 
 h2. Example
 
