@@ -3,3 +3,11 @@ A Nested Iterator occurs when a block contains another block.
 h2. Current Support in Reek
 
 Nested Iterators reports failing methods only once.
+
+h2. Configuration
+
+Nested Iterators supports only the [[Basic Smell Options]].
+
+Nested Iterators's default configuration is:<pre><code>---
+NestedIterators: 
+  enabled: true</code></pre>
