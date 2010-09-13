@@ -1,4 +1,4 @@
-A Large Class is a class or module that has a large number of instance variables, methods or lines of code.
+A Large Class is a class or module that has a large number of instance variables, methods or lines of code _in any one piece of its specification_. (That is, this smell relates to pieces of the class's specification, not to the size of the corresponding instance of @Class@.)
 
 h2. Current Support in Reek
 
@@ -22,3 +22,5 @@ LargeClass:
   - Module
   - String
   enabled: true</code></pre>
+
+The Large Class detector is disabled whenever Reek is asked to check an instance of @Class@ or @Module@.
