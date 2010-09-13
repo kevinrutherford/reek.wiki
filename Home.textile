@@ -1,4 +1,4 @@
-!>http://www.refactoring-workbook.com/sites/default/files/reek-logo.jpg!
+!>http://www.refactoring-workbook.com/sites/default/files/reek-logo-large.jpg!
 
 Starting points for more information about reek:
 
