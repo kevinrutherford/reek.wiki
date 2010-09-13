@@ -7,3 +7,10 @@ h2. Current Support in Reek
 Currently Uncommunicative Name checks for
 * 1-character names
 * names consisting of a single character followed by a number
+
+h2. Configuration
+
+Reek's Uncommunicative Name detector supports the [[Basic Smell Options]], plus:
+
+|_. Option |_. Value |_. Effect |
+| @bad_names@ |  array of regular expressions | The set of regular expressions that Reek uses to check for bad names. Defaults to [/^.[0-9]*$/]. |
