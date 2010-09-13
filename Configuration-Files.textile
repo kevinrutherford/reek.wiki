@@ -3,12 +3,10 @@ The exact behaviour of Reek's code smell detectors can be configured by placing 
 Before examining each source file, Reek initializes its smell detectors using the file @config/defaults.reek@ as installed by the Reek gem. Reek then overlays this initial configuration by loading up all files called @*.reek@ found anywhere on the source file's full path. Configuration files are overlaid in the order of "furthest away" first.
 
 For example, suppose the following files exist:
-<pre><code>
-/site.reek
+<pre><code>/site.reek
 /defaults.reek
 /home/kr/work/exceptions.reek
-/home/kr/preferences.reek
-</code></pre>
+/home/kr/preferences.reek</code></pre>
 And suppose you ask Reek to check the file @/home/kr/work/subject.rb@.
 
 After initializing its smell detectors from @config/defaults.reek@, Reek will then overlay their settings by reading @/site.reek@ and @/defaults.reek@ (in an order that is not predictable), followed by @/home/kr/preferences.reek@ and then @/home/kr/work/exceptions.reek@.
