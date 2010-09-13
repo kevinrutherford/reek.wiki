@@ -2,23 +2,23 @@ Smells are indicators of where your code might be hard to read, maintain or evol
 
 Reek currently includes very naive checks for the following smells:
 
-* [[Attribute]] (since release *1.2.2*; disabled by default)
-* [[Class Variable]] (since release *1.2.1*)
+* [[Attribute]] (disabled by default)
+* [[Class Variable]]
 * [[Control Couple]], including
-** Boolean Parameter (since release *1.2.7*)
-* [[Data Clump]] (since release *1.1.3.15*)
+** Boolean Parameter
+* [[Data Clump]]
 * [[Duplication]]
-* [[Irresponsible Module]] (since release *1.2.7*)
+* [[Irresponsible Module]]
 * [[Large Class]]
 * [[Long Method]]
 * [[Long Parameter List]]
-* Low Cohesion (since release *1.2.7*), including
+* Low Cohesion, including
 ** [[Feature Envy]]
 ** [[Utility Function]]
 * [[Nested Iterators]]
-* [[Simulated Polymorphism]] (since release *1.1.3.14*)
+* [[Simulated Polymorphism]]
 * [[Uncommunicative Name]], including
-** Uncommunicative Method Name (since release *1.2.7*)
-** Uncommunicative Module Name (since release *1.2.7*)
-** Uncommunicative Parameter Name (since release *1.2.7*)
-** Uncommunicative Variable Name (since release *1.2.7*)
+** Uncommunicative Method Name
+** Uncommunicative Module Name
+** Uncommunicative Parameter Name
+** Uncommunicative Variable Name
