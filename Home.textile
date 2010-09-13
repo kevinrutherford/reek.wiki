@@ -9,7 +9,7 @@ or...
 
 * download the Reek gem => [[Installation]]
 * learn how to use Reek => [[Getting Started]]
-* browse the API => "http://reek.rubyforge.org/rdoc/":http://reek.rubyforge.org/rdoc/
+* browse the RDoc => "http://rdoc.info/projects/kevinrutherford/reek":http://rdoc.info/projects/kevinrutherford/reek
 
 or...
 * browse the source code => "http://github.com/kevinrutherford/reek":http://github.com/kevinrutherford/reek
