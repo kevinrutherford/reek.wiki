@@ -32,4 +32,4 @@ That's it -- you're up and running with Reek!
 
 (*Note* that Reek isn't yet able to see all of the problems with your code. So for example it can't see that the @CsvWriter#write_line@ method is both formatting and outputting the CSV strings -- or indeed that the @CsvWriter@ class similarly has more than one responsibility.)
 
-Next you'll probably want to explore Reek's [[Command-Line Options]] and [[Configuration Files]].
+Next you'll probably want to explore Reek's [[Command-Line Options]] and [[Configuration Files]], or take a look at [[Reek-Driven Development]].
