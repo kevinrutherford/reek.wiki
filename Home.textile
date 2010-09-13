@@ -3,4 +3,4 @@
 Starting points for more information about reek:
 
     * Documentation: "rdoc on rubyforge":http://reek.rubyforge.org
-    * Bugs & feature suggestions: see the "project page on rubyforge":http://rubyforge.org/projects/reek
+    * Bugs & feature suggestions: see the "project page on Lighthouse":http://kevinrutherford.lighthouseapp.com/projects/24596-reek/overview
