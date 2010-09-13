@@ -7,4 +7,14 @@ h2. Example
 Here's a script that finds all [[Class Variable]]s and prints their names:
 
 <pre>
+#! /usr/bin/ruby
+
+require 'rubygems'
+require 'reek'
+
+dir = Dir['lib/**/*.rb']
+warnings = Reek::Examiner.new(dir).all_active_smells
+
+cvs = warnings.select {|warning| warning.smell['class'] == 'ClassVariable'}
+cvs.each {|warning| puts warning.smell['variable'] }
 </pre>
