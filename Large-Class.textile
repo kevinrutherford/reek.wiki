@@ -16,11 +16,6 @@ Large Class's default configuration is currently:<pre><code>---
 LargeClass: 
   max_methods: 25
   max_instance_variables: 9
-  exclude: 
-  - Array
-  - Hash
-  - Module
-  - String
   enabled: true</code></pre>
 
 The Large Class detector is disabled whenever Reek is asked to check an instance of @Class@ or @Module@.
