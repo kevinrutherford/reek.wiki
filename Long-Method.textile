@@ -18,7 +18,7 @@ So the following method would score +6 in Reek's statement-counting algorithm:
     val[0] = nil                                                   # +5
   end
   val                                                              # +6
-end</code</pre>
+end</code></pre>
 
 (You might argue that the two assigments within the first @if@ should count as statements, and that perhaps the nested assignment should count as +2. If you do, please feel free to vote up ticket #32.)
 
