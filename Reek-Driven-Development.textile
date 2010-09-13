@@ -16,7 +16,7 @@ end
 
 Now the command <code>rake reek</code> will run reek on your source code (and in this case, it fails if it finds any smells). For more detailed information about Reek's integration with Rake, see [[Rake Task]] in this wiki.
 
-h2. reek/spec
+h2. reek/adapters/spec
 
 But there's another way; a much more effective "Reek-driven" approach: add Reek expectations directly into your Rspec specs. Here's an example taken directly from Reek's own source code:
 
