@@ -10,5 +10,4 @@ $ multiruby -S rake test:all
 ...
 
 TOTAL RESULT = 0 failures out of 3
-
 Passed: 1.8.6-p369, 1.9.1-p243, 1.8.7-p174</code></pre>
