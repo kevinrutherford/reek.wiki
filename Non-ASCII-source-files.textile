@@ -5,5 +5,6 @@ The Reek gem includes the class "Reek::RakeTask":http://reek.rubyforge.org/rdoc/
 Reek::RakeTask.new('utf8_file') do |t|
   t.source_files = 'my_utf8_file.rb'
   t.ruby_opts = ['-Ku']
-end</code></pre>
+end
+</code></pre>
 If this approach is inconvenient for you, consider raising a "ticket":http://github.com/kevinrutherford/reek/issues to request either a <code>-K</code> or a <code>--ruby-opts</code> command-line option.
