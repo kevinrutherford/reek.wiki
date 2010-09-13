@@ -21,8 +21,6 @@ Currently Reek only reports a Control Couple when the parameter itself is the te
 
 h2. Configuration
 
-@ControlCouple@'s default configuration is:
-<pre><code>
----
+@ControlCouple@'s default configuration is:<pre><code>---
 ControlCouple: 
   enabled: true</code></pre>
