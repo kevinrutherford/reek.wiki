@@ -14,7 +14,6 @@ A simple example would be the @quoted@ parameter in the following method:
     puts @value
   end
 end</code></pre>
-In this case, the simplest fix would be to delete the @write@ method, because the caller can simply call @write_quoted@ or @puts@.
 
 h2. Current Support in Reek
 
