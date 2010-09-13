@@ -10,7 +10,7 @@ Now suppose I ask Reek to check the file @/home/kr/work/subject.rb@ and I have t
 
 /site.reek<pre><code>---
 FeatureEnvy:
-  exceptions:
+  exclude:
   - view
   - report</code></pre>
 /home/kr/work/exceptions.reek<pre><code>---
@@ -19,7 +19,7 @@ FeatureEnvy:
 After initializing FeatureEnvy from @config/defaults.reek@, Reek will then overlay their settings by reading @/site.reek@, followed by  @/home/kr/work/exceptions.reek@. The result is
 <pre><code>---
 FeatureEnvy:
-  exceptions:
+  exclude:
   - view
   - report
   enabled: false</code></pre>
