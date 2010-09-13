@@ -6,7 +6,7 @@ h2. Current Support in Reek
 
 Currently Uncommunicative Name checks for
 * 1-character names
-* names consisting of a single character followed by a number
+* any name ending with a number
 
 h2. Configuration
 
