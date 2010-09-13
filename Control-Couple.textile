@@ -12,13 +12,11 @@ h2. Configuration
 
 Control Couple supports only the [[Basic Smell Options]].
 
-|_. Option |_. Value |_. Effect |
-| @enabled@ |  Boolean | Determines whether the Control Couple smell detector is active. Defaults to @true@ |
-| @exceptions@ | an array of strings or regular expressions | Ignores any context whose full description (see <strong>%c</strong> in [[Command-Line Options]]) matches any element of this array. Defaults to empty, which means that Reek will report every Control Couple it finds. |
-
-ControCouple's default configuration is:<pre><code>---
+Control Couple's default configuration is:<pre><code>---
 ControlCouple: 
   enabled: true</code></pre>
+
+(ie. enabled, with no exceptions).
 
 h2. Example
 
