@@ -1,0 +1,23 @@
+Reek is invoked using command-lines of the form:
+<pre><code>$ reek [options] sources...</code></pre>
+That is, the name of the tool (reek), optionally followed by any number of configuration switches, followed by any number of "sources".
+
+h2. Sources
+
+The "sources" supplied to Reek on the command-line will usually be Ruby source files; for example:
+<pre><code>$ reek lib/*.rb</code></pre>
+But occasionally you may want to quickly check a code snippet without going to the trouble of creating a file to hold it. You can pass the snippet directly to Reek thus:
+<pre><code>$ reek "def x() true end"
+x has the name 'x' (Uncommunicative Name)
+</code></pre>
+In general, Reek tries to read each argument as if it were a source file; and if no such file exists, the argument will be interpreted as a source snippet.
+
+h2. Options
+
+The Reek command-line tool has the following options:
+
+| -h | -<nop>-help | Show this message |
+| -f | -<nop>-format FORMAT | Specify the format of smell warnings |
+| -c | -<nop>-context-first | Sort by context; sets the format string to "%c %w (%s)" |
+| -s | -<nop>-smell-first | Sort by smell; sets the format string to "[%s] %c %w" |
+|-v | -<nop>-version | Show version |
