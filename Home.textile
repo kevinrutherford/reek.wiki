@@ -49,7 +49,7 @@ Reek will report the following code smells in this file:
 $ reek csv_writer.rb
 CsvWriter#write_line calls fields.length multiple times (Duplication)
 CsvWriter#write_line has approx 6 statements (Long Method)
-CsvWriter#write_line/block has the variable name 'i' (Uncommunicative Name)
+CsvWriter#write_line has the variable name 'i' (Uncommunicative Name)
 </pre>
 
 h2. Features
