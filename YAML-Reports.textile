@@ -97,5 +97,5 @@ h2. Examples
     class: ControlCouple
     subclass: BooleanParameter
     parameter: arg
-    message: has boolean parameter arg
+    message: has boolean parameter 'arg'
 </pre>
