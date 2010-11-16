@@ -7,6 +7,7 @@ h2. Current Support in Reek
 Currently Uncommunicative Name checks for
 * 1-character names
 * any name ending with a number
+* camelCaseVariableNames
 
 h2. Configuration
 
