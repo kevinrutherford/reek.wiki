@@ -81,15 +81,15 @@ h2. I want to ...
 
 * download the Reek gem => [[Installation]]
 * learn how to use Reek => [[Getting Started]]
-* browse the RDoc => "http://rdoc.info/projects/kevinrutherford/reek":http://rdoc.info/projects/kevinrutherford/reek
-* browse the relish page => "http://relishapp.com/kevinrutherford/reek":http://relishapp.com/kevinrutherford/reek
+* browse the RDoc => "http://rdoc.info/projects/troessner/reek":http://rdoc.info/projects/troessner/reek
+* browse the relish page => "http://relishapp.com/troessner/reek":http://relishapp.com/troessner/reek
 
 or...
-* browse the source code => "http://github.com/kevinrutherford/reek":http://github.com/kevinrutherford/reek
-* clone the latest source code => "git://github.com/kevinrutherford/reek.git":git://github.com/kevinrutherford/reek.git
+* browse the source code => "http://github.com/troessner/reek":http://github.com/troessner/reek
+* clone the latest source code => "git://github.com/troessner/reek.git":git://github.com/troessner/reek.git
 
 or...
 * review Reek => "https://www.ohloh.net/p/reek":https://www.ohloh.net/p/reek
-* request a feature => "github":http://github.com/kevinrutherford/reek/issues
-* report a defect => "github":http://github.com/kevinrutherford/reek/issues
-* contact the author => "http://github.com/kevinrutherford":http://github.com/kevinrutherford
+* request a feature => "github":http://github.com/troessner/reek/issues
+* report a defect => "github":http://github.com/troessner/reek/issues
+* contact the author => "http://github.com/troessner":http://github.com/troessner
