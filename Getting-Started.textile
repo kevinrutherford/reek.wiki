@@ -1,4 +1,4 @@
-First, make sure you have Ruby and ruby gems; then see the [[Installation]] page to get a copy of Reek. Now let's put it to work!
+First, make sure you have Ruby and Rubygems; then see the [[Installation]] page to get a copy of Reek. Now let's put it to work!
 
 Imagine you have a source file called @csv_writer.rb@ with the following contents:
 
