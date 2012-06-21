@@ -8,7 +8,7 @@ h3. Building the Gem yourself
 
 Get Reek's latest source code from Git:
 
-<pre><code>git clone git://github.com/kevinrutherford/reek.git
+<pre><code>git clone git://github.com/troessner/reek.git
 cd reek
 rake install_gem
 </code></pre>
