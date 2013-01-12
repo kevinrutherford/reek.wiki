@@ -54,7 +54,7 @@ spec/samples/demo/demo.rb -- 6 warnings:
 
 h2. Features
 
-Reek currently includes checks for some aspects of [[Control Couple]], [[Data Clump]], [[Feature Envy]], [[Large Class]], [[Long Method]], [[Long Parameter List]], [[Simulated Polymorphism]], [[Uncommunicative Name]], [[Unused parameter]] and more. See the [[Code Smells]] for up to date details of exactly what Reek will check in your code.
+Reek currently includes checks for some aspects of [[Control Couple]], [[Data Clump]], [[Feature Envy]], [[Large Class]], [[Long Method]], [[Long Parameter List]], [[Simulated Polymorphism]], [[Uncommunicative Name]], [[Unused Parameters]] and more. See the [[Code Smells]] for up to date details of exactly what Reek will check in your code.
 
 h3. Integration
 
