@@ -1,0 +1,1 @@
+Check: Are there unused parameters in any method?
