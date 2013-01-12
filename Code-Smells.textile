@@ -22,3 +22,4 @@ Reek currently includes very naive checks for the following smells:
 ** Uncommunicative Module Name
 ** Uncommunicative Parameter Name
 ** Uncommunicative Variable Name
+* [[Unused Parameters]]
