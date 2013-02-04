@@ -16,6 +16,7 @@ Reek currently includes very naive checks for the following smells:
 ** [[Feature Envy]]
 ** [[Utility Function]]
 * [[Nested Iterators]]
+* [[Nil Check]]
 * [[Simulated Polymorphism]]
 * [[Uncommunicative Name]], including
 ** Uncommunicative Method Name
