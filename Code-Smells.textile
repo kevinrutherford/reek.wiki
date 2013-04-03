@@ -6,19 +6,25 @@ Reek currently includes very naive checks for the following smells:
 * [[Class Variable]]
 * [[Control Couple]], including
 ** Boolean Parameter
+** Control Parameter
 * [[Data Clump]]
-* [[Duplication]]
-* [[Irresponsible Module]]
-* [[Large Class]]
-* [[Long Method]]
-* [[Long Parameter List]]
+* [[Duplication]], including
+** Duplicate Method Call
 * Low Cohesion, including
 ** [[Feature Envy]]
 ** [[Utility Function]]
+* [[Irresponsible Module]]
+* [[Long Parameter List]], and its special case
+** Long Yield List
 * [[Nested Iterators]]
-* [[Nil Check]]
 * [[Simulated Polymorphism]], including
+** [[Nil Check]]
 ** Repeated Conditional
+* [[Large Class]], including
+** Too Many Instance Variables
+** Too Many Methods
+* [[Long Method]], including
+** Too Many Statements
 * [[Uncommunicative Name]], including
 ** Uncommunicative Method Name
 ** Uncommunicative Module Name
