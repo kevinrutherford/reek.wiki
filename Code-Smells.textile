@@ -26,8 +26,8 @@ Reek currently includes very naive checks for the following smells:
 * [[Long Method]], including
 ** Too Many Statements
 * [[Uncommunicative Name]], including
-** Uncommunicative Method Name
-** Uncommunicative Module Name
-** Uncommunicative Parameter Name
-** Uncommunicative Variable Name
+** [[Uncommunicative Method Name]]
+** [[Uncommunicative Module Name]]
+** [[Uncommunicative Parameter Name]]
+** [[Uncommunicative Variable Name]]
 * [[Unused Parameters]]
