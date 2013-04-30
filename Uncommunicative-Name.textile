@@ -4,15 +4,9 @@ Poor names make it hard for the reader to build a mental picture of what's going
 
 h2. Current Support in Reek
 
-Currently Uncommunicative Name checks for
-* 1-character names
-* any name ending with a number
-* camelCaseVariableNames
+In earlier versions, Reek had a single "Uncommunicative Name" check. This has now been divided into a family of four checks:
 
-h2. Configuration
-
-Reek's Uncommunicative Name detector supports the [[Basic Smell Options]], plus:
-
-|_. Option |_. Value |_. Effect |
-| @reject@ | array of regular expressions | The set of regular expressions that Reek uses to check for bad names. Defaults to [/^.[0-9]*$/]. |
-| @accept@ | array of strings or regular expressions | Names that will be accepted (not reported) even if they match one of the @reject@ expressions. |
+* [[Uncommunicative Method Name]]
+* [[Uncommunicative Module Name]]
+* [[Uncommunicative Parameter Name]]
+* [[Uncommunicative Variable Name]]
