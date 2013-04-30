@@ -4,7 +4,7 @@ Poor names make it hard for the reader to build a mental picture of what's going
 
 h2. Current Support in Reek
 
-Currently Uncommunicative Method Name checks for:
+Currently Uncommunicative Module Name checks for:
 * 1-character names
 * any name ending with a number
 
