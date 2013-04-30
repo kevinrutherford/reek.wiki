@@ -11,7 +11,7 @@ Currently Uncommunicative Method Name checks for:
 
 h2. Configuration
 
-Reek's Uncommunicative Name detector supports the [[Basic Smell Options]], plus:
+Reek's Uncommunicative Method Name detector supports the [[Basic Smell Options]], plus:
 
 |_. Option |_. Value |_. Effect |
 | @reject@ | array of regular expressions | The set of regular expressions that Reek uses to check for bad names. Defaults to @[/^[a-z]$/, /[0-9]$/, /[A-Z]/]@. |
