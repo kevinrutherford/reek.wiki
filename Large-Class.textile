@@ -12,4 +12,4 @@ Reek's Large Class detector supports the [[Basic Smell Options]], plus:
 | @max_methods@ |  integer | The maximum number of methods allowed in a class before a warning is issued. Defaults to 25. |
 | @max_instance_variables@ |  integer | The maximum number of instance variables allowed in a class before a warning is issued. Defaults to 9. |
 
-The Large Class detector is disabled whenever Reek is asked to check an instance of @Class@ or @Module@. The file @config/defaults.reek@ (shipped with the Reek gem) lists the default configuration settings for this smell.
+The Large Class detector is disabled whenever Reek is asked to check an instance of @Class@ or @Module@. The file @config/.reek@ (shipped with the Reek gem) lists the default configuration settings for this smell.
