@@ -21,13 +21,27 @@ $stdin -- 1 warning:
 
 h4. Output smell's line number
 
-By passing in a <code>-n</code> flag to the <code>reek</code> command, the output will show the line number. 
+By passing in a <code>-n</code> flag to the <code>reek</code> command, the output will suppress the line numbers. 
 <pre><code>$ cat -n mess.rb
      1	def clean ; end
      2	def x
      3	  ["a", "b"].map{ |l| l.upcase }
      4	end
 $ reek -n mess.rb
+mess.rb -- 4 warnings:
+  x doesn't depend on instance state (UtilityFunction)
+  x has the name 'x' (UncommunicativeMethodName)
+  x has the variable name 'l' (UncommunicativeVariableName)
+  x refers to l more than self (FeatureEnvy)
+</code></pre>
+
+Otherwise line numbers will be shown as in the following example.
+<pre><code>$ cat -n mess.rb
+     1	def clean ; end
+     2	def x
+     3	  ["a", "b"].map{ |l| l.upcase }
+     4	end
+$ reek mess.rb
 mess.rb -- 4 warnings:
   [2]:x doesn't depend on instance state (UtilityFunction)
   [2]:x has the name 'x' (UncommunicativeMethodName)
