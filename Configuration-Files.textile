@@ -1,6 +1,8 @@
 The behaviour of Reek's code smell detectors can be configured by placing YAML files among your source files. See the relevant wiki page for details of the configuration options for each of the detected [[Code Smells]].
 
-Before examining each source file, Reek initializes its smell detectors using the file @config/.reek@ as installed by the Reek gem. Reek then overlays this initial configuration by loading up all files called @*.reek@ found anywhere on the source file's full path. Configuration files are overlaid in the order of "furthest away" first.
+Before examining each source file, Reek initializes its smell detectors using the file @config/.reek@ as installed by the Reek gem. Reek then overlays this initial configuration by loading up all files called @*.reek@ found anywhere on the source file's full path. Configuration files are overlaid in the order of "furthest away" first. 
+
+When a configuration file is overlaid unto another, it overrides values present in both configuration files. If this value is expressed as an array of values, the value takes the form of the new array. This allows to overrides default values to better customize the behaviour of Reek.
 
 As an example, let's look at one particular smell. The default configuration options for FeatureEnvy are:
 <pre><code>---
