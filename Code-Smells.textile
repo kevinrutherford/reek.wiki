@@ -23,7 +23,7 @@ Reek currently includes very naive checks for the following smells:
 * [[Large Class]], including
 ** Too Many Instance Variables
 ** Too Many Methods
-* [[Too-Many-Statements]]
+* [[Too Many Statements]]
 * [[Uncommunicative Name]], including
 ** [[Uncommunicative Method Name]]
 ** [[Uncommunicative Module Name]]
