@@ -1,8 +1,8 @@
-A Long Method is any method that has a large number of lines.
+A method with Too Many Statements is any method that has a large number of lines.
 
 h2. Current Support in Reek
 
-Currently Long Method warns about any method that has more than 5 "statements". Reek's smell detector for Long Method counts +1 for every simple statement in a method and +1 for every statement within a control structure (@if@, @else@, @case@, @when@, @for@, @while@, @until@, @begin@, @rescue@ -- but it doesn't count the control structure itself.
+Currently Too Many Statements warns about any method that has more than 5 "statements". Reek's smell detector for Too Many Statements counts +1 for every simple statement in a method and +1 for every statement within a control structure (@if@, @else@, @case@, @when@, @for@, @while@, @until@, @begin@, @rescue@ -- but it doesn't count the control structure itself.
 
 So the following method would score +6 in Reek's statement-counting algorithm:
 
@@ -24,16 +24,16 @@ end</code></pre>
 
 h2. Configuration
 
-Reek's Long Method detector supports the [[Basic Smell Options]], plus:
+Reek's Too Many Statements detector supports the [[Basic Smell Options]], plus:
 
 |_. Option |_. Value |_. Effect |
 | @max_statements@ |  integer | The maximum number of statements allowed in a method before a warning is issued. Defaults to 5. |
 
-Long Method's default configuration is:<pre><code>---
+Too Many Statements's default configuration is:<pre><code>---
 LongMethod: 
-  max_statements: 5
-  exclude: 
+  enabled: true
+  exclude:
   - initialize
-  enabled: true</code></pre>
+  max_statements: 5</code></pre>
 
 By default, @initialize@ is not checked for length; any class's constructor can be as long as necessary.
