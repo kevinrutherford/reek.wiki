@@ -30,7 +30,7 @@ Reek's Too Many Statements detector supports the [[Basic Smell Options]], plus:
 | @max_statements@ |  integer | The maximum number of statements allowed in a method before a warning is issued. Defaults to 5. |
 
 Too Many Statements's default configuration is:<pre><code>---
-LongMethod: 
+TooManyStatements:
   enabled: true
   exclude:
   - initialize
