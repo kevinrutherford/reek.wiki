@@ -10,20 +10,20 @@ Reek currently includes very naive checks for the following smells:
 * [[Data Clump]]
 * [[Duplication]], including
 ** Duplicate Method Call
-* Low Cohesion, including
-** [[Feature Envy]]
-** [[Utility Function]]
 * [[Irresponsible Module]]
-* [[Long Parameter List]], and its special case
-** Long Yield List
-* [[Nested Iterators]]
-* [[Simulated Polymorphism]], including
-** [[Nil Check]]
-** Repeated Conditional
 * [[Large Class]], including
 ** Too Many Instance Variables
 ** Too Many Methods
+* [[Long Parameter List]], and its special case
+** Long Yield List
+* Low Cohesion, including
+** [[Feature Envy]]
+** [[Utility Function]]
+* [[Nested Iterators]]
 * [[Prima-Donna-Method]]
+* [[Simulated Polymorphism]], including
+** [[Nil Check]]
+** Repeated Conditional
 * [[Too Many Statements]]
 * [[Uncommunicative Name]], including
 ** [[Uncommunicative Method Name]]
