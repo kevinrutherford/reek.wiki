@@ -23,6 +23,7 @@ Reek currently includes very naive checks for the following smells:
 * [[Large Class]], including
 ** Too Many Instance Variables
 ** Too Many Methods
+* [[Prima-Donna-Method]]
 * [[Too Many Statements]]
 * [[Uncommunicative Name]], including
 ** [[Uncommunicative Method Name]]
