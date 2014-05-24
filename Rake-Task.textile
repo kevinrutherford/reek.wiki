@@ -16,4 +16,4 @@ rake reek REEK_OPTS=-s                   # sorts the report by smell</code></pre
 
 The Rake task can be configured by setting its attributes (see the "rdoc":http://rdoc.info/github/troessner/reek for details).
 
-See also: [Reek-Driven-Development]
+See also: [[Reek-Driven-Development]]
