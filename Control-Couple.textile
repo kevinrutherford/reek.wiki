@@ -7,8 +7,8 @@ Control Coupling reduces the code's flexibility by creating a dependency between
 h2. Current Support in Reek
 
 Currently Reek warns about control coupling when:
-* a method parameter or block parameter is the tested value in a conditional statement (as in the example below); or
-* a method parameter is defaulted to @true@ or @false@.
+* ControlParameter - a method parameter or block parameter is the tested value in a conditional statement (as in the example below); or
+* BooleanParameter - a method parameter is defaulted to @true@ or @false@.
 
 h2. Configuration
 
