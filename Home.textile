@@ -96,7 +96,6 @@ h2. I want to ...
 * download the Reek gem => [[Installation]]
 * learn how to use Reek => [[Getting Started]]
 * browse the RDoc => "http://rdoc.info/projects/troessner/reek":http://rdoc.info/projects/troessner/reek
-* browse the relish page => "http://relishapp.com/troessner/reek":http://relishapp.com/troessner/reek
 
 or...
 * browse the source code => "http://github.com/troessner/reek":http://github.com/troessner/reek
