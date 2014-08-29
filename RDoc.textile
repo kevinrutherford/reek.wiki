@@ -1,1 +1,0 @@
-The RDoc for the latest Reek code is hosted on "rdoc.info":http://rdoc.info/projects/kevinrutherford/reek. This documentation always reflects the HEAD of kevinrutherford’s master branch and may therefore be slightly different from the latest gem release.
