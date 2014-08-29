@@ -1,4 +1,3 @@
-Reek's own source code runs at zero smells all of the time -- does yours?
 
 h2. rake
 
