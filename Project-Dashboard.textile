@@ -1,4 +1,0 @@
-This project cares about code quality, so it's only right that Reek's own internal quality be continually visible:
-
-* Caliper displays the metric_fu results and graphs for all commits to Reek's source code. See "Reek on Caliper":http://devver.net/caliper/project?repo=git%3A%2F%2Fgithub.com%2Fkevinrutherford%2Freek.git
-* Ohloh shows project usage and reviews. See "Reek on Ohloh":http://www.ohloh.net/p/reek
