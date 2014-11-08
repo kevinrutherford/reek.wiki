@@ -5,7 +5,7 @@ Reek currently includes checks for the following smells:
 * [[Attribute]] (disabled by default)
 * [[Class Variable]]
 * [[Control Couple]], including
-** Boolean Parameter
+** [[Boolean Parameter]]
 ** Control Parameter
 * [[Data Clump]]
 * [[Duplication]], including
