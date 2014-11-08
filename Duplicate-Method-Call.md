@@ -39,5 +39,6 @@ The approach you take will depend on balancing other factors in your code.
 
 Reek's Duplication detector currently offers the [[Basic Smell Options]], plus:
 
-|_. Option |_. Value |_. Effect |
-| @max_calls@ |  integer | The maximum number of duplicate calls allowed within a method. Defaults to 1. |
+Option | Value | Effect
+-------|-------|-------
+`max_calls` |  integer | The maximum number of duplicate calls allowed within a method. Defaults to 1.
