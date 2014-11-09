@@ -76,8 +76,8 @@ reek [options] [dir_or_source_file]*
 
 there are quite a few other ways how to use reek in your projects:
 
-(1) Use Reek's [[Rake Task]] to automate detecting code smells
-(2) Add Reek's custom matcher to your Rspec examples like this:
+# Use Reek's [[Rake Task]] to automate detecting code smells
+# Add Reek's custom matcher to your Rspec examples like this:
 
 ```Ruby  
 require 'rubygems'
@@ -91,7 +91,7 @@ my_precious_code.should_not reek # Well, it does.
 ```
 (TODO: This whole section is obscure)
 
-(3) Include <i>reek</i> using the [[Developer API]]
+# Include <i>reek</i> using the [[Developer API]]
 
 h2. Developing reek
 
@@ -105,7 +105,7 @@ bundle exec cucumber features/your_file.feature     # Runs all scenarios in your
 bundle exec cucumber features/your_file.feature:23  # Runs scenario at line 23
 ```
 
-(TODO: Not enough)
+TODO: Not enough information.
 
 h2. Output formats
 
@@ -114,9 +114,10 @@ TODO
 h2. Miscellaneous
 
 TODO
+
 h2. Additional resources
 
 Find out more:
 
-* "Stack Overflow": http://stackoverflow.com/questions/tagged/reek
-* browse the RDoc: http://rdoc.info/projects/troessner/reek
+* "Stack Overflow":http://stackoverflow.com/questions/tagged/reek
+* "RDoc":http://rdoc.info/projects/troessner/reek
