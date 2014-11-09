@@ -76,8 +76,8 @@ reek [options] [dir_or_source_file]*
 
 there are quite a few other ways how to use reek in your projects:
 
-# Use Reek's [[Rake Task]] to automate detecting code smells
-# Add Reek's custom matcher to your Rspec examples like this:
+* Use Reek's [[Rake Task]] to automate detecting code smells
+* Add Reek's custom matcher to your Rspec examples like this:
 
 ```Ruby  
 require 'rubygems'
@@ -91,7 +91,7 @@ my_precious_code.should_not reek # Well, it does.
 ```
 (TODO: This whole section is obscure)
 
-# Include <i>reek</i> using the [[Developer API]]
+* Include <i>reek</i> using the [[Developer API]]
 
 h2. Developing reek
 
