@@ -60,11 +60,11 @@ reek --help
 
 For a summary of those CLI options see [[Command-Line Options]]. 
 
-Apart from that, <pre>reek</pre> offers quite a few ways for configuring it:
+Apart from that, <i>reek</i> offers quite a few ways for configuring it:
 
 * The first thing you probably want to check out are the [[Basic Smell Options]]
-* <pre>reek</pre> is not the police. In case you need to suppress a smell warning for whatever reasons have a look at [[Smell Suppression]]
-* Lastly there are a couple of ways to configure <pre>reek</pre> via [[Configuration Files]]
+* <i>reek</i> is not the police. In case you need to suppress a smell warning for whatever reasons have a look at [[Smell Suppression]]
+* Lastly there are a couple of ways to configure <i>reek</i> via [[Configuration Files]]
 
 h2. Integration
 
