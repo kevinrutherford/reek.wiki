@@ -4,25 +4,18 @@ Before examining each source file, Reek initializes its smell detectors using th
 
 When a configuration file is overlaid unto another, it overrides values present in both configuration files. If this value is expressed as an array of values, the configuration value takes the form of the new array. This allows to override default values to better customize the behaviour of Reek.
 
-As an example, let's look at one particular smell. The default configuration options for FeatureEnvy are:
-<pre><code>---
-FeatureEnvy:
-  enabled: true</code></pre>
-Now suppose I ask Reek to check the file @/home/kr/work/subject.rb@ and I have the following additional config files in my environment:
+<u>As an example, let's look at one particular smell:</u>
 
-/site.reek<pre><code>---
+By default configuration FeatureEnvy is enabled.
+Now suppose I'd like to disable this smell for whatever reasons I could just add a file called "settings.reek" at the top level with the following content:
+
+```yaml
+---
 FeatureEnvy:
-  exclude:
-  - view
-  - report</code></pre>
-/home/kr/work/exceptions.reek<pre><code>---
-FeatureEnvy:
-  enabled: false</code></pre>
-After initializing FeatureEnvy from @config/.reek@, Reek will then overlay their settings by reading @/site.reek@, followed by  @/home/kr/work/exceptions.reek@. The result is
-<pre><code>---
-FeatureEnvy:
-  exclude:
-  - view
-  - report
-  enabled: false</code></pre>
-All of which means that the FeatureEnvy detector would not be enabled for this run of Reek.
+  enabled: false
+```
+
+The filename can be anything as long as it ends in ".reek", so you could go with "config.reek" or whatever suits you as well.
+
+TODO: Make it clearer how configuration files overlay each other by giving understandable examples.
+
