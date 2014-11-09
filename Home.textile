@@ -1,6 +1,6 @@
-<div style="float:right; margin: 0 0 0.5em 1em"><a href="http://www.amazon.com/Refactoring-Ruby-William-C-Wake/dp/0321545044/"><img src="http://www.refactoringinruby.info/images/cover.jpg" width="200" style="border: 1px solid silver"/></a></div>
+h1. Reek - The code smell detector for Ruby
 
-Welcome to the home of Reek, the code smell detector for Ruby!
+h2. Quickstart
 
 Reek is a tool that examines Ruby classes, modules and methods and reports any [[Code Smells]] it finds. Install it like this:
 
@@ -12,12 +12,6 @@ and run it like this:
 
 <pre>
 reek [options] [dir_or_source_file]*
-</pre>
-
-For more information see [[Command-Line Options]] or run
-
-<pre>
-reek --help
 </pre>
 
 h2. Example
@@ -52,11 +46,27 @@ spec/samples/demo/demo.rb -- 6 warnings:
   Dirty#awful has unused parameter 'y' (UnusedParameters)
 </pre>
 
-h2. Features
+h2. Code smells
 
 Reek currently includes checks for some aspects of [[Control Couple]], [[Data Clump]], [[Feature Envy]], [[Large Class]], [[Long Parameter List]], [[Simulated Polymorphism]], [[Too Many Statements]], [[Uncommunicative Name]], [[Unused Parameters]] and more. See the [[Code Smells]] for up to date details of exactly what Reek will check in your code.
 
-h3. Integration
+h2. Configuration
+
+For a basic overview, run
+
+<pre>
+reek --help
+</pre>
+
+Besides the flags from above, `reek` offers sophisticated ways for configuring it:
+
+* [[Basic Smell Options]]
+* [[Smell Suppression]]
+* [[Configuration-Files]]
+
+For more information see [[Command-Line Options]]. 
+
+h2. Integration
 
 Basically there are two ways to use reek in your project except for the obvious static code analysis:
 
@@ -74,35 +84,16 @@ include Reek::Spec
 'foo'.should_not reek and puts 'foo does not reek'
 ```
 
-Note the `include..` line.
+(3) [[Developer API]]
 
-h3. Dependencies
 
-Reek makes use of the following other gems:
+h2. Developing reek
 
-* ruby_parser
-* sexp_processor
-* ruby2ruby
+TODO
 
-h2. Learn More
+h2. Additional resources
 
-Find out more about Reek from any of the following sources:
+Find out more:
 
-* [[Getting Started]] on this wiki
-* "Stack Overflow":http://stackoverflow.com/questions/tagged/reek
-
-h2. I want to ...
-
-* download the Reek gem => [[Installation]]
-* learn how to use Reek => [[Getting Started]]
-* browse the RDoc => "http://rdoc.info/projects/troessner/reek":http://rdoc.info/projects/troessner/reek
-
-or...
-* browse the source code => "http://github.com/troessner/reek":http://github.com/troessner/reek
-* clone the latest source code => "git://github.com/troessner/reek.git":git://github.com/troessner/reek.git
-
-or...
-* review Reek => "https://www.ohloh.net/p/reek":https://www.ohloh.net/p/reek
-* request a feature => "github":http://github.com/troessner/reek/issues
-* report a defect => "github":http://github.com/troessner/reek/issues
-* contact the author => "http://github.com/troessner":http://github.com/troessner
+* "Stack Overflow": http://stackoverflow.com/questions/tagged/reek
+* browse the RDoc: http://rdoc.info/projects/troessner/reek
