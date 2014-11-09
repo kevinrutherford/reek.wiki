@@ -68,9 +68,15 @@ Apart from that, <i>reek</i> offers quite a few ways for configuring it:
 
 h2. Integration
 
-Basically there are two ways to use reek in your project except for the obvious static code analysis:
+Besides the obvious
 
-(1) Use Reek's [[Rake Task]] to easily add Reek to your Rakefile
+<pre>
+reek [options] [dir_or_source_file]*
+</pre>
+
+there are quite a few other ways how to use reek in your projects:
+
+(1) Use Reek's [[Rake Task]] to automate detecting code smells
 (2) Add Reek's custom matcher to your Rspec examples like this:
 
 ```Ruby  
@@ -83,13 +89,23 @@ include Reek::Spec
 'foo'.should == 'foo' and puts 'foo equals foo'
 'foo'.should_not reek and puts 'foo does not reek'
 ```
+(TODO: This whole section is obscure)
 
-(3) [[Developer API]]
-
+(3) Include <i>reek</i> using the [[Developer API]]
 
 h2. Developing reek
 
-TODO
+The first thing you want to do after checking out the source code is probably to run the tests.
+You can do this like this:
+
+<pre>
+bundle exec rspec spec/your/file_spec.rb            # Runs all tests in spec/your/file_spec.rb
+bundle exec rspec spec/your/file_spec.rb:23         # Runs test in line 23
+bundle exec cucumber features/your_file.feature     # Runs all scenarios in your_file.feature
+bundle exec cucumber features/your_file.feature:23  # Runs scenario at line 23
+</pre>
+
+(TODO: Not enough)
 
 h2. Additional resources
 
