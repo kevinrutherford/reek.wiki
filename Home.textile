@@ -86,8 +86,8 @@ require 'reek'
 require 'reek/spec'
 include Reek::Spec
 
-'foo'.should == 'foo' and puts 'foo equals foo'
-'foo'.should_not reek and puts 'foo does not reek'
+my_precious_code = 'class C; def m; end; end'
+my_precious_code.should_not reek # Well, it does.
 ```
 (TODO: This whole section is obscure)
 
@@ -98,15 +98,22 @@ h2. Developing reek
 The first thing you want to do after checking out the source code is probably to run the tests.
 You can do this like this:
 
-<pre>
+```bash
 bundle exec rspec spec/your/file_spec.rb            # Runs all tests in spec/your/file_spec.rb
 bundle exec rspec spec/your/file_spec.rb:23         # Runs test in line 23
 bundle exec cucumber features/your_file.feature     # Runs all scenarios in your_file.feature
 bundle exec cucumber features/your_file.feature:23  # Runs scenario at line 23
-</pre>
+```
 
 (TODO: Not enough)
 
+h2. Output formats
+
+TODO
+
+h2. Miscellaneous
+
+TODO
 h2. Additional resources
 
 Find out more:
