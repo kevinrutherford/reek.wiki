@@ -1,3 +1,5 @@
+## Introduction
+
 A candidate method for the `Prima Donna Method` smell are methods whose names end with an exclamation mark.
 
 An exclamation mark in method names means (the explanation below is taken from [here](http://dablog.rubypal.com/2007/8/15/bang-methods-or-danger-will-rubyist) ):
@@ -43,3 +45,7 @@ end
 ```
 
 In this example, `reek` would not report the `prima donna method` smell for the method `foo` of the `Dangerous` module.
+
+## Configuration
+
+`reek`'s Data Clump detector currently offers only the [[Basic Smell Options]].
