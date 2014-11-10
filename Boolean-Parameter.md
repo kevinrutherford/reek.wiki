@@ -36,3 +36,7 @@ default initializer like in the example above.
 ## Configuration
 
 _Boolean Parameter_ supports only the [[Basic Smell Options]].
+
+## Getting rid of the smell
+
+TODO
