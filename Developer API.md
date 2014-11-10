@@ -1,8 +1,8 @@
 ## Introduction
 
-Reek provides a simple API to help you integrate it into other tools. The main classes used for this will be @Reek::Examiner@ and @Reek::SmellWarning@ (you can use any of Reek's other classes, but their definitions may not always be supported as Reek evolves).
+Reek provides a simple API to help you integrate it into other tools. The main classes used for this will be _Reek::Examiner_ and _Reek::SmellWarning_ (you can use any of Reek's other classes, but their definitions may not always be supported as Reek evolves).
 
-For full details see the API documentation at "rdoc.info":http://www.rubydoc.info/github/troessner/reek.
+For full details see the API documentation at [rdoc.info](http://www.rubydoc.info/github/troessner/reek)
 
 ## Example
 
