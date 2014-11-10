@@ -1,4 +1,7 @@
-Duplicate Method Call is a special case of [[Duplication]].
+## Introduction
+
+Duplication occurs when two fragments of code look nearly identical, or when two fragments of code have nearly identical effects at some conceptual level.
+Reek implements a check for _Duplicate Method Call_.
 
 ## Current support in Reek
 
@@ -8,30 +11,30 @@ Reek's Duplicate Method Call detector checks for repeated identical method calls
 
 Here's a very much simplified and contrived example. The following method will report a warning:
 
-<pre>
+```Ruby
 def double_thing()
   @other.thing + @other.thing
 end
-</pre>
+```
 
 One quick approach to silence Reek would be to refactor the code thus:
 
-<pre>
+```Ruby
 def double_thing()
   thing = @other.thing
   thing + thing
 end
-</pre>
+```
 
 A slightly different approach would be to replace all calls of `double_thing` by calls to `@other.double_thing`:
 
-<pre>
+```Ruby
 class Other
   def double_thing()
     thing + thing
   end
 end
-</pre>
+```
 
 The approach you take will depend on balancing other factors in your code.
 
