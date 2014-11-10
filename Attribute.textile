@@ -33,3 +33,7 @@ Attribute:
 ```
 
 in your reek configuration file.
+
+h2. Configuration
+
+Attribute supports only the [[Basic Smell Options]].
