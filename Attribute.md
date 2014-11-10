@@ -1,4 +1,4 @@
-h2. Introduction
+## Introduction
 
 A class that publishes a getter or setter for an instance variable invites client classes to become too intimate with its inner workings, and in particular with its representation of state.
 
@@ -19,7 +19,7 @@ test.rb -- 1 warning:
   [2]:Klass declares the attribute dummy (Attribute)
 ```
 
-h2. Support in Reek
+## Support in Reek
 
 Right now this smell is disabled by default since it is highly subjective.
 
@@ -34,6 +34,6 @@ Attribute:
 
 in your reek configuration file.
 
-h2. Configuration
+## Configuration
 
-Attribute supports only the [[Basic Smell Options]].
+_Attribute_ supports only the [[Basic Smell Options]].
