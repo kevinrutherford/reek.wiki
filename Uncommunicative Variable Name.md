@@ -6,7 +6,7 @@ Poor names make it hard for the reader to build a mental picture of what's going
 
 ## Current Support in Reek
 
-Currently Uncommunicative Variable Name checks for:
+`Uncommunicative Variable Name` checks for:
 
 * 1-character names
 * any name ending with a number
@@ -14,7 +14,7 @@ Currently Uncommunicative Variable Name checks for:
 
 ## Configuration
 
-Reek's Uncommunicative Variable Name detector supports the [[Basic Smell Options]], plus:
+`reek`'s `Uncommunicative Variable Name` detector supports the [[Basic Smell Options]], plus:
 
 | Option         | Value       | Effect  |
 | ---------------|-------------|---------|
