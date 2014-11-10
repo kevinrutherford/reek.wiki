@@ -1,5 +1,0 @@
-Duplication occurs when two fragments of code look nearly identical, or when two fragments of code have nearly identical effects at some conceptual level.
-
-h2. Current Support in Reek
-
-Reek implements a check for [[Duplicate Method Call]].
