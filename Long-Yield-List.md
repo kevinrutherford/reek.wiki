@@ -1,6 +1,6 @@
 ## Introduction
 
-A _Long Yield List_ occurs when a method has a lot of parameters.
+A _Long Yield List_ occurs when a method yields a lot of arguments to the block it gets passed.
 
 ## Example
 
