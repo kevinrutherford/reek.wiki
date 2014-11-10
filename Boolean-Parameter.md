@@ -1,10 +1,10 @@
-h2. Introduction
+## Introduction
 
 Boolean Parameter is a special case of [[Control Couple]], where a method parameter is defaulted
 to true or false. A Boolean parameter effectively permits a method's caller
 to decide which execution path to take.
 
-h2. Example
+## Example
 
 ```Ruby
 class Dummy
@@ -28,11 +28,11 @@ test.rb -- 3 warnings:
 
 Note that both smells are reported, BooleanParameter and ControlParameter
 
-h2. Current support in Reek
+## Current support in Reek
 
 Currently Reek can only detect a Boolean parameter when it has a
 default initializer like in the example above.
 
-h2. Configuration
+## Configuration
 
 <i>BooleanParameter</i> supports only the [[Basic Smell Options]].
