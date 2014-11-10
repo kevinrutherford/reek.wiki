@@ -21,5 +21,6 @@ In the current implementation, Reek checks for multiple conditionals testing the
 
 `Reek`'s `Simulated Polymorphism` detector currently offers the [[Basic Smell Options]], plus:
 
-|_. Option |_. Value |_. Effect |
-| @max_ifs@ |  integer | The maximum number of identical conditional tests permitted before Reek raises a warning. Defaults to 2. |
+| Option         | Value       | Effect  |
+| ---------------|-------------|---------|
+| `max_ifs` |  integer | The maximum number of identical conditional tests permitted before Reek raises a warning. Defaults to 2. |
