@@ -1,3 +1,5 @@
+## Introduction
+
 Simulated Polymorphism occurs when
 
 * code uses a case statement (especially on a type field);
@@ -7,14 +9,17 @@ Simulated Polymorphism occurs when
 
 Conditional code is hard to read and understand, because the reader must hold more state in his head. When the same value is tested in multiple places throughout an application, any change to the set of possible values will require many methods and classes to change. Tests for the type of an object may indicate that the abstraction represented by that type is not completely defined (or understood).
 
-h2. Current Support in Reek
+## Example
 
-The Simulated Polymorphism detector is new in Reek version *1.1.3.14*.
+TODO
+
+## Current Support in `reek`
+
 In the current implementation, Reek checks for multiple conditionals testing the same value throughout a single class.
 
-h2. Configuration
+## Configuration
 
-Reek's Simulated Polymorphism detector currently offers the [[Basic Smell Options]], plus:
+`Reek`'s `Simulated Polymorphism` detector currently offers the [[Basic Smell Options]], plus:
 
 |_. Option |_. Value |_. Effect |
 | @max_ifs@ |  integer | The maximum number of identical conditional tests permitted before Reek raises a warning. Defaults to 2. |
