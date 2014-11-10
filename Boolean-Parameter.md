@@ -1,7 +1,7 @@
 ## Introduction
 
-Boolean Parameter is a special case of [[Control Couple]], where a method parameter is defaulted
-to true or false. A Boolean parameter effectively permits a method's caller
+_Boolean Parameter_ is a special case of [[Control Couple]], where a method parameter is defaulted
+to true or false. A _Boolean Parameter_ effectively permits a method's caller
 to decide which execution path to take.
 
 ## Example
@@ -26,7 +26,7 @@ test.rb -- 3 warnings:
   [2]:Dummy#hit_the_switch is controlled by argument switch (ControlParameter)
 ```
 
-Note that both smells are reported, BooleanParameter and ControlParameter
+Note that both smells are reported, _Boolean Parameter_ and _Control Parameter_.
 
 ## Current support in Reek
 
@@ -35,4 +35,4 @@ default initializer like in the example above.
 
 ## Configuration
 
-<i>BooleanParameter</i> supports only the [[Basic Smell Options]].
+_Boolean Parameter_ supports only the [[Basic Smell Options]].
