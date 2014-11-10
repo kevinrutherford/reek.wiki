@@ -48,4 +48,4 @@ In this example, `reek` would not report the `prima donna method` smell for the 
 
 ## Configuration
 
-`reek`'s Data Clump detector currently offers only the [[Basic Smell Options]].
+`Prima Donna Method` currently offers only the [[Basic Smell Options]].
