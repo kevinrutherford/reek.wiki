@@ -1,6 +1,6 @@
 ## Introduction
 
-A Long Parameter List occurs when a method has a lot of parameters.
+A _Long Parameter List_ occurs when a method has a lot of parameters.
 
 ## Example
 
