@@ -1,4 +1,17 @@
-In some cases, it may be necessary to suppress one or more of reek's smell warnings for a particular method or class. This can be done using special comments, like so:
+## Introduction
+
+In some cases, it may be necessary to suppress one or more of reek's smell warnings for a particular method or class. 
+
+Possible reasons for this could be:
+
+* The code is outside of your control and you can't fix it
+* `reek` is not the police. You might have legit reasons why your source code is good as it is.
+
+## How to disable smell detection
+
+First and foremost, there are the [[Basic Smell Options]] you can use.
+
+Besides from that, you can use special comments, like so:
 
 ```ruby
 # This method smells of :reek:NestedIterators
