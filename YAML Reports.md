@@ -1,17 +1,20 @@
-Since release *1.2.7*, Reek's @--yaml@ option writes on $stdout a YAML dump of the smells found. Each reported smell has a number of standard fields and a number of fields that are specific to the smell's type. The common fields are as follows:
+## Introduction
 
-|_.Field |_.Type |_.Value |
-| source | string | The name of the source file containing the smell, or @$stdin@ |
+`Reek`'s `--yaml` option writes on $stdout a YAML dump of the smells found. Each reported smell has a number of standard fields and a number of fields that are specific to the smell's type. The common fields are as follows:
+
+| Field         | Type       | Value  |
+| ---------------|-------------|---------|
+| source | string | The name of the source file containing the smell, or `$stdin` |
 | lines | array | The source file line number(s) that contribute to this smell |
 | context | string | The name of the class, module or method containing the smell |
 | class | string | The class to which this smell belongs |
 | subclass | string | This smell's subclass within the above class |
 | message | string | The message that would have been printed in a standard Reek report |
-| is_active | boolean | @false@ if the smell is masked by a config file; @true@ otherwise |
+| is_active | boolean | `false` if the smell is masked by a config file; `true` otherwise |
 
-All of these fields are grouped into hashes @location@, @smell@ and @status@ (see the examples below).
+All of these fields are grouped into hashes `location`, `smell` and `status` (see the examples below).
 
-h2. Examples
+## Examples
 
 [[Duplication]]:
 
