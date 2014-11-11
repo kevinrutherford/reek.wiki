@@ -8,8 +8,7 @@ Reek currently includes checks for the following smells:
 ** [[Boolean Parameter]]
 ** Control Parameter
 * [[Data Clump]]
-* [[Duplication]], including
-** [[Duplicate Method Call]]
+* [[Duplicate Method Call]]
 * [[Irresponsible Module]]
 * [[Large Class]], including
 ** Too Many Instance Variables
