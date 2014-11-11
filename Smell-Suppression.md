@@ -1,6 +1,6 @@
 ## Introduction
 
-In some cases, it might be necessary to suppress one or more of reek's smell warnings for a particular method or class. 
+In some cases, it might be necessary to suppress one or more of `reek`'s smell warnings for a particular method or class. 
 
 Possible reasons for this could be:
 
