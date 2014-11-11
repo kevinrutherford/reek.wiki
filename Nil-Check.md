@@ -5,7 +5,7 @@ Additionally to that, type checks often mask bigger problems in your source code
 
 ## Example
 
-Given this class:
+Given
 
 ```Ruby
 class Klass
@@ -23,13 +23,15 @@ end
 test.rb -- 1 warning:
   [3]:Klass#nil_checker performs a nil-check. (NilCheck)
 ```
+
 ##  Current Support in Reek
 
 `NilCheck` reports use of 
+
 * <code>.nil?</code> method
 * <code>==</code> and <code>===</code> operators when checking vs. <code>nil</code>
 * case statements that use syntax like <code>when nil</code>
 
 ## Configuration
 
-`Nil Check` offers only the [[Basic Smell Options]].
+`Nil Check` offers the [[Basic Smell Options]].
