@@ -2,7 +2,9 @@
 
 A class that publishes a getter or setter for an instance variable invites client classes to become too intimate with its inner workings, and in particular with its representation of state.
 
-An example would be:
+## Example
+
+Given:
 
 ```Ruby
 class Klass
@@ -10,9 +12,9 @@ class Klass
 end
 ```
 
-This would result in the following output when scanned:
+`reek` would emit the following warning:
 
-```Bash
+```
 reek test.rb
 
 test.rb -- 1 warning:
@@ -23,7 +25,9 @@ test.rb -- 1 warning:
 
 Right now this smell is disabled by default since it is highly subjective.
 
-When this detector is enabled it raises a warning for every @attr@, @attr_reader@, @attr_writer@ and @attr_accessor@ -- including those that are private.
+When this detector is enabled it raises a warning for every `attr`, `attr_reader`, `attr_writer` and `attr_accessor` -- including those that are private.
+
+## Configuration
 
 If you want to enable it you can do so by placing
 
@@ -34,6 +38,4 @@ Attribute:
 
 in your reek configuration file.
 
-## Configuration
-
-_Attribute_ supports only the [[Basic Smell Options]].
+`Attribute` supports only the [[Basic Smell Options]].
