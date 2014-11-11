@@ -1,10 +1,12 @@
 ## Introduction
 
-In general, a Data Clump occurs when the same two or three items frequently appear together in classes and parameter lists, or when a group of instance variable names start or end with similar substrings.
+In general, a `Data Clump` occurs when the same two or three items frequently appear together in classes and parameter lists, or when a group of instance variable names start or end with similar substrings.
 
 The recurrence of the items often means there is duplicate code spread around to handle them. There may be an abstraction missing from the code, making the system harder to understand.
 
 ## Example
+
+Given
 
 ```Ruby
 class Dummy
@@ -14,7 +16,7 @@ class Dummy
 end
 ```
 
-This would give the following reek warning:
+`reek` would emit the following warning:
 
 ```
 test.rb -- 1 warning:
@@ -27,11 +29,11 @@ A possible way to fix this problem (quoting from [Martin Fowler](http://martinfo
 
 ## Current Support in Reek
 
-Currently Reek looks for a group of two or more parameters with the same names that are expected by three or more methods of a class.
+`reek` looks for a group of two or more parameters with the same names that are expected by three or more methods of a class.
 
 ## Configuration
 
-Reek's Data Clump detector currently offers the [[Basic Smell Options]], plus:
+Reek's Data Clump detector offers the [[Basic Smell Options]], plus:
 
 | Option         | Value       | Effect  |
 | ---------------|-------------|---------|
