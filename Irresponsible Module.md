@@ -4,7 +4,7 @@ Classes and modules are the units of reuse and release. It is therefore consider
 
 ## Example
 
-Consider this class:
+Given
 
 ```Ruby
 class Dummy
@@ -12,7 +12,7 @@ class Dummy
 end
 ```
 
-Scanning this with reek would give the following output:
+`reek` would emit the following warning:
 
 ```
 test.rb -- 1 warning:
@@ -28,10 +28,10 @@ class Dummy
 end
 ```
 
-## Current Support in Reek
+## Current Support in reek
 
-Irresponsible Module currently checks classes, but not modules.
+`Irresponsible Module` currently checks classes, but not modules.
 
 ## Configuration
 
-Irresponsible Module supports only the [[Basic Smell Options]].
+`Irresponsible Module` supports only the [[Basic Smell Options]].
