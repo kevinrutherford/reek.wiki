@@ -4,7 +4,7 @@ A `Nested Iterator` occurs when a block contains another block.
 
 ## Example
 
-Given this class:
+Given
 
 ```Ruby
 class Duck
@@ -33,4 +33,4 @@ Nested Iterators reports failing methods only once.
 
 ## Configuration
 
-`Nested Iterators` offers only the [[Basic Smell Options]].
+`Nested Iterators` offers the [[Basic Smell Options]].
