@@ -113,7 +113,18 @@ From then on continue by following the establish [pull request workflow](https:/
 
 ## Additional resources
 
-Find out more:
+### Tools
+
+There's a vim plugin for `reek`:
+[https://github.com/rainerborene/vim-reek](https://github.com/rainerborene/vim-reek)
+
+TextMate Bundle for `reek`:
+[https://github.com/peeyush1234/reek.tmbundle](https://github.com/peeyush1234/reek.tmbundle)
+
+Colorful output for `reek`: [Preek](https://github.com/joenas/preek) (also with
+[Guard::Preek](https://github.com/joenas/guard-preek))
+
+### Find out more:
 
 * [Stack Overflow](http://stackoverflow.com/questions/tagged/reek)
 * [RDoc](http://rdoc.info/projects/troessner/reek)
