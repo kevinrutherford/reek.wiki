@@ -1,24 +1,22 @@
-h1. Reek - The code smell detector for Ruby
-
-h2. Quickstart
+## Quickstart
 
 Reek is a tool that examines Ruby classes, modules and methods and reports any [[Code Smells]] it finds. Install it like this:
 
-<pre>
+```Bash
 gem install reek
-</pre>
+```
 
 and run it like this:
 
-<pre>
+```Bash
 reek [options] [dir_or_source_file]*
-</pre>
+```
 
-h2. Example
+## Example
 
 Imagine a source file <tt>demo.rb</tt> containing:
 
-<pre>
+```Ruby
 class Dirty
   # This method smells of :reek:NestedIterators but ignores them
   def awful(x, y, offset = 0, log = false)
@@ -27,11 +25,11 @@ class Dirty
     puts @screen.contents
   end
 end
-</pre>
+```
 
 Reek will report the following code smells in this file:
 
-<pre>
+```
 $ reek demo.rb
 spec/samples/demo/demo.rb -- 6 warnings:
   Dirty has no descriptive comment (IrresponsibleModule)
@@ -44,46 +42,51 @@ spec/samples/demo/demo.rb -- 6 warnings:
   Dirty#awful has unused parameter 'offset' (UnusedParameters)
   Dirty#awful has unused parameter 'x' (UnusedParameters)
   Dirty#awful has unused parameter 'y' (UnusedParameters)
-</pre>
+```
 
-h2. Code smells
+## Code smells
 
 Reek currently includes checks for some aspects of [[Control Couple]], [[Data Clump]], [[Feature Envy]], [[Large Class]], [[Long Parameter List]], [[Simulated Polymorphism]], [[Too Many Statements]], [[Uncommunicative Name]], [[Unused Parameters]] and more. See the [[Code Smells]] for up to date details of exactly what Reek will check in your code.
 
-h2. Configuration
+## Configuration
 
 For a basic overview, run
 
-<pre>
+```Ruby
 reek --help
-</pre>
+```
 
 For a summary of those CLI options see [[Command-Line Options]]. 
 
-Apart from that, <i>reek</i> offers quite a few ways for configuring it:
+Apart from that, `reek` offers quite a few ways for configuring it:
 
 * The first thing you probably want to check out are the [[Basic Smell Options]]
-* <i>reek</i> is not the police. In case you need to suppress a smell warning for whatever reasons have a look at [[Smell Suppression]]
-* Lastly there are a couple of ways to configure <i>reek</i> via [[Configuration Files]]
+* `reek` is not the police. In case you need to suppress a smell warning for whatever reasons have a look at [[Smell Suppression]]
+* Lastly there are a couple of ways to configure `reek` via [[Configuration Files]]
 
-h2. Integration
+## Integration
 
 Besides the obvious
 
-<pre>
+```Bash
 reek [options] [dir_or_source_file]*
-</pre>
+```
 
 there are quite a few other ways how to use reek in your projects:
 
-* Use Reek's [[Rake Task]] to automate detecting code smells
-* Add Reek's custom matcher to your Rspec examples ("This is still TODO":https://github.com/troessner/reek/issues/315)
-* Include <i>reek</i> using the [[Developer API]]
+* Use `reek`'s [[Rake Task]] to automate detecting code smells
+* Add `reek`'s custom matcher to your Rspec examples ([This is still TODO](https://github.com/troessner/reek/issues/315))
+* Include `reek` using the [[Developer API]]
 
-h2. Developing reek
+## Developing reek / Contributing
 
-The first thing you want to do after checking out the source code is probably to run the tests.
-You can do this like this:
+The first thing you want to do after checking out the source code is to run bundler
+
+```
+bundle install
+```
+
+and then to run the tests:
 
 ```bash
 bundle exec rspec spec/your/file_spec.rb            # Runs all tests in spec/your/file_spec.rb
@@ -92,19 +95,25 @@ bundle exec cucumber features/your_file.feature     # Runs all scenarios in your
 bundle exec cucumber features/your_file.feature:23  # Runs scenario at line 23
 ```
 
-TODO: Not enough information.
+Or just run the whole test suite by running
 
-h2. Output formats
+```
+bundle exec rake
+```
 
-TODO
+From then on continue by following the establish [pull request workflow](https://help.github.com/articles/using-pull-requests/).
 
-h2. Miscellaneous
+## Output formats
 
-TODO
+`reek` supports 3 output formats:
 
-h2. Additional resources
+* plain text (default)
+* html (-H, --html)
+* yaml (-y, --yaml)
+
+## Additional resources
 
 Find out more:
 
-* "Stack Overflow":http://stackoverflow.com/questions/tagged/reek
-* "RDoc":http://rdoc.info/projects/troessner/reek
+* [Stack Overflow](http://stackoverflow.com/questions/tagged/reek)
+* [RDoc](http://rdoc.info/projects/troessner/reek)
