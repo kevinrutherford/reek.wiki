@@ -12,7 +12,7 @@ class Dummy
 end
 ```
 
-results in the following reek output when scanned:
+`reek` would report the following warning:
 
 ```
 test.rb -- 1 warning:
