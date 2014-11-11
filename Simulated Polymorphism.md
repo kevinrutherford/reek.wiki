@@ -40,11 +40,11 @@ test.rb -- 4 warnings:
 
 ## Current Support in reek
 
-In the current implementation, Reek checks for multiple conditionals testing the same value throughout a single class and for [[Nil Check]].
+`reek` checks for multiple conditionals testing the same value throughout a single class and for [[Nil Check]].
 
 ## Configuration
 
-`reek`'s `Simulated Polymorphism` detector currently offers the [[Basic Smell Options]], plus:
+`reek`'s `Simulated Polymorphism` detector offers the [[Basic Smell Options]], plus:
 
 | Option         | Value       | Effect  |
 | ---------------|-------------|---------|
