@@ -10,9 +10,9 @@ So, for example, gsub! is the dangerous version of gsub. exit! is the dangerous 
 
 Such a method is called `Prima Donna Method` if and only if her non-bang version does not exist and this method is reported as a smell.
 
-## Current Support in Reek
+## Example
 
-Given this example:
+Given
 
 ```Ruby
 class C
@@ -48,4 +48,4 @@ In this example, `reek` would not report the `prima donna method` smell for the 
 
 ## Configuration
 
-`Prima Donna Method` offers only the [[Basic Smell Options]].
+`Prima Donna Method` offers the [[Basic Smell Options]].
