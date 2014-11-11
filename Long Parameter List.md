@@ -1,8 +1,10 @@
 ## Introduction
 
-A _Long Parameter List_ occurs when a method has a lot of parameters.
+A `Long Parameter List` occurs when a method has a lot of parameters.
 
 ## Example
+
+Given
 
 ```Ruby
 class Dummy
@@ -12,7 +14,7 @@ class Dummy
 end
 ```
 
-results in the following reek output when scanned:
+`reek` would report the following warning:
 
 ```
 test.rb -- 1 warning:
@@ -23,7 +25,7 @@ A common solution to this problem would be the introduction of parameter objects
 
 ## Current Support in Reek
 
-Currently Long Parameter List reports any method or block with more than 3 parameters.
+`Long Parameter List` reports any method or block with more than 3 parameters.
 
 ## Configuration
 
