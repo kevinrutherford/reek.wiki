@@ -1,14 +1,17 @@
+## Introduction
+
 Every smell detector in Reek offers at least the following configuration options:
 
-|_. Option |_. Value |_. Effect |
-| @enabled@ |  Boolean | Determines whether the smell detector is active. Defaults to @true@ |
-| @exclude@ | an array of strings or regular expressions | Ignores any context whose full description (see <strong>%c</strong> in [[Command-Line Options]]) matches any element of this array. |
+| Option         | Value       | Effect  |
+| ---------------|-------------|---------|
+| `enabled` |  Boolean | Determines whether the smell detector is active. Defaults to `true` |
+| `exclude` | an array of strings or regular expressions | Ignores any context whose full description (see <strong>%c</strong> in [[Command-Line Options]]) matches any element of this array. |
 
-The file @config/defaults.reek@ (shipped with the Reek gem) lists any default exclusions for each smell.
+The file `config/defaults.reek` (shipped with the Reek gem) lists any default exclusions for each smell.
 
-h2. Examples
+## Examples
 
-<u>An easy example:</u>
+<u>An easy one:</u>
 
 To stop Reek reporting smells in any method called @write@ you might create a configuration file containing this:
 
