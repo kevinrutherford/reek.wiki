@@ -8,7 +8,22 @@ A Utility Function often arises because it must manipulate other objects (usuall
 
 ## Example
 
-TODO
+Given
+
+```Ruby
+class UtilityFunction
+  def showcase(argument)
+    argument.to_s + argument.to_i
+  end
+end
+```
+
+`reek` would report:
+
+```
+test.rb -- 2 warnings:
+  [2]:UtilityFunction#showcase doesn't depend on instance state (UtilityFunction)
+```
 
 ## Current Support in reek
 
