@@ -1,6 +1,6 @@
 ## Quickstart
 
-Reek is a tool that examines Ruby classes, modules and methods and reports any [[Code Smells]] it finds. Install it like this:
+`reek` is a tool that examines Ruby classes, modules and methods and reports any [[Code Smells]] it finds. Install it like this:
 
 ```Bash
 gem install reek
@@ -46,7 +46,7 @@ spec/samples/demo/demo.rb -- 6 warnings:
 
 ## Code smells
 
-Reek currently includes checks for some aspects of [[Control Couple]], [[Data Clump]], [[Feature Envy]], [[Large Class]], [[Long Parameter List]], [[Simulated Polymorphism]], [[Too Many Statements]], [[Uncommunicative Name]], [[Unused Parameters]] and more. See the [[Code Smells]] for up to date details of exactly what Reek will check in your code.
+`reek` currently includes checks for some aspects of [[Control Couple]], [[Data Clump]], [[Feature Envy]], [[Large Class]], [[Long Parameter List]], [[Simulated Polymorphism]], [[Too Many Statements]], [[Uncommunicative Name]], [[Unused Parameters]] and more. See the [[Code Smells]] for up to date details of exactly what `reek` will check in your code.
 
 ## Configuration
 
