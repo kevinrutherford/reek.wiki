@@ -11,15 +11,40 @@ Conditional code is hard to read and understand, because the reader must hold mo
 
 ## Example
 
-TODO
+Given
 
-## Current Support in `reek`
+```Ruby
+class RepeatedConditionals
+  attr_accessor :switch
 
-In the current implementation, Reek checks for multiple conditionals testing the same value throughout a single class.
+  def repeat_1
+    puts "Repeat 1!" if switch
+  end
+
+  def repeat_2
+    puts "Repeat 2!" if switch
+  end
+
+  def repeat_3
+    puts "Repeat 3!" if switch
+  end
+end
+```
+
+`reek` would emit the following warning:
+
+```
+test.rb -- 4 warnings:
+  [5, 9, 13]:RepeatedConditionals tests switch at least 3 times (RepeatedConditional)
+```
+
+## Current Support in reek
+
+In the current implementation, Reek checks for multiple conditionals testing the same value throughout a single class and for [[Nil Check]].
 
 ## Configuration
 
-`Reek`'s `Simulated Polymorphism` detector currently offers the [[Basic Smell Options]], plus:
+`reek`'s `Simulated Polymorphism` detector currently offers the [[Basic Smell Options]], plus:
 
 | Option         | Value       | Effect  |
 | ---------------|-------------|---------|
