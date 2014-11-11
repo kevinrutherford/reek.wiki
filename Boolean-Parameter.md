@@ -1,10 +1,12 @@
 ## Introduction
 
-_Boolean Parameter_ is a special case of [[Control Couple]], where a method parameter is defaulted
+`Boolean Parameter` is a special case of [[Control Couple]], where a method parameter is defaulted
 to true or false. A _Boolean Parameter_ effectively permits a method's caller
 to decide which execution path to take. This is a case of bad cohesion. You're creating a dependency between methods that is not really necessary, thus increasing coupling.
 
 ## Example
+
+Given
 
 ```Ruby
 class Dummy
@@ -20,19 +22,19 @@ class Dummy
 end
 ```
 
-results in:
+`reek` would emit the following warning:
 
-```Bash
+```
 test.rb -- 3 warnings:
   [1]:Dummy#hit_the_switch has boolean parameter 'switch' (BooleanParameter)
   [2]:Dummy#hit_the_switch is controlled by argument switch (ControlParameter)
 ```
 
-Note that both smells are reported, _Boolean Parameter_ and _Control Parameter_.
+Note that both smells are reported, `Boolean Parameter` and `Control Parameter`.
 
 ## Getting rid of the smell
 
-This is highly dependent on your exact architecture, but looking at the example above what you could do is:
+This is highly dependant on your exact architecture, but looking at the example above what you could do is:
 
 * Move everything in the `if` branch into a separate method
 * Move everything in the `else` branch into a separate method
@@ -41,9 +43,8 @@ This is highly dependent on your exact architecture, but looking at the example 
 
 ## Current support in Reek
 
-Currently Reek can only detect a Boolean parameter when it has a
-default initializer like in the example above.
+Reek can only detect a Boolean parameter when it has a default initializer like in the example above.
 
 ## Configuration
 
-_Boolean Parameter_ supports the [[Basic Smell Options]].
+`Boolean Parameter` supports the [[Basic Smell Options]].
