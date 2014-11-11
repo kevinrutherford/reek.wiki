@@ -27,7 +27,7 @@ Fixing those problems is out of the scope of this document but an easy solution 
 `reek` warns about control coupling when:
 
 * ControlParameter - a method parameter or block parameter is the tested value in a conditional statement (as in the example below); or
-* BooleanParameter - a method parameter is defaulted to @true@ or @false@.
+* BooleanParameter - a method parameter is defaulted to `true` or `false`.
 
 ## Configuration
 
