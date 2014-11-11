@@ -13,7 +13,7 @@ The file `config/defaults.reek` (shipped with the Reek gem) lists any default ex
 
 <u>An easy one:</u>
 
-To stop Reek reporting smells in any method called @write@ you might create a configuration file containing this:
+To stop Reek reporting smells in any method called `write` you might create a configuration file containing this:
 
 ```yaml
 ControlCouple: 
@@ -21,15 +21,13 @@ ControlCouple:
   - write
 ```
 
-Or like this:
+Or a little more sophisticated using a ruby regex like this:
 
 ```yaml
 ControlCouple: 
   exclude:
   - !ruby/regexp /write/
 ```
-
-(TODO: Explain the "ruby/regexp" part)
 
 <u>A more sophisticated one:</u>
 
@@ -41,4 +39,4 @@ FeatureEnvy:
     - "ApplicationController#respond"
 ```
 
-This would not report FeatureEnvy for the instance method "MyModel#do_things", the whole module "MyHelper" and the "respond" instance method of "ApplicationController"
+This would not report FeatureEnvy for the instance method `MyModel#do_things`, the whole module `MyHelper` and the `respond` instance method of `ApplicationController`
