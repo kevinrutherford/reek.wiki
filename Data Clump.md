@@ -4,10 +4,6 @@ In general, a Data Clump occurs when the same two or three items frequently appe
 
 The recurrence of the items often means there is duplicate code spread around to handle them. There may be an abstraction missing from the code, making the system harder to understand.
 
-## Current Support in Reek
-
-Currently Reek looks for a group of two or more parameters with the same names that are expected by three or more methods of a class.
-
 ## Example
 
 ```Ruby
@@ -25,7 +21,13 @@ test.rb -- 1 warning:
   [2, 3, 4]:Dummy takes parameters [y1, y2] to 3 methods (DataClump)
 ```
 
-Fixing this depends on your exact requirements and is out of the scope of this document. (TODO: At least link to a helpful article).
+A possible way to fix this problem (quoting from [Martin Fowler](http://martinfowler.com/bliki/DataClump.html)):
+
+>> The first step is to replace data clumps with objects and use the objects whenever you see them. An immediate benefit is that you'll shrink some parameter lists. The interesting stuff happens as you begin to look for behavior to move into the new objects.
+
+## Current Support in Reek
+
+Currently Reek looks for a group of two or more parameters with the same names that are expected by three or more methods of a class.
 
 ## Configuration
 
