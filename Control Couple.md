@@ -12,8 +12,8 @@ You can find a good write-up regarding this problem [here](http://solnic.eu/2012
 
 `reek` warns about control coupling when:
 
-* [[ControlParameter]] - a method parameter or block parameter is the tested value in a conditional statement (as in the example below); or
-* [[BooleanParameter]] - a method parameter is defaulted to `true` or `false`.
+* [[Control-Parameter]] - a method parameter or block parameter is the tested value in a conditional statement (as in the example below); or
+* [[Boolean-Parameter]] - a method parameter is defaulted to `true` or `false`.
 
 ## Configuration
 
