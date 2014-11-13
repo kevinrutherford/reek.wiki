@@ -9,43 +9,6 @@ Simulated Polymorphism occurs when
 
 Conditional code is hard to read and understand, because the reader must hold more state in his head. When the same value is tested in multiple places throughout an application, any change to the set of possible values will require many methods and classes to change. Tests for the type of an object may indicate that the abstraction represented by that type is not completely defined (or understood).
 
-## Example
-
-Given
-
-```Ruby
-class RepeatedConditionals
-  attr_accessor :switch
-
-  def repeat_1
-    puts "Repeat 1!" if switch
-  end
-
-  def repeat_2
-    puts "Repeat 2!" if switch
-  end
-
-  def repeat_3
-    puts "Repeat 3!" if switch
-  end
-end
-```
-
-`reek` would emit the following warning:
-
-```
-test.rb -- 4 warnings:
-  [5, 9, 13]:RepeatedConditionals tests switch at least 3 times (RepeatedConditional)
-```
-
 ## Current Support in reek
 
-`reek` checks for multiple conditionals testing the same value throughout a single class and for [[Nil Check]].
-
-## Configuration
-
-`reek`'s `Simulated Polymorphism` detector offers the [[Basic Smell Options]], plus:
-
-| Option         | Value       | Effect  |
-| ---------------|-------------|---------|
-| `max_ifs` |  integer | The maximum number of identical conditional tests permitted before Reek raises a warning. Defaults to 2. |
+`reek` checks for [Repeated Conditionals]  and for [[Nil Check]].
