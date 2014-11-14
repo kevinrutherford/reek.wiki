@@ -1,6 +1,6 @@
 ## Introduction
 
-`Repeated Conditionals` is a special case of [[Simulated Polymorphism]]. Basically it means you are checking the same value throughout a single class and take decisions based on this.
+`Repeated Conditional` is a special case of [[Simulated Polymorphism]]. Basically it means you are checking the same value throughout a single class and take decisions based on this.
 
 ## Example
 
