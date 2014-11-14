@@ -11,4 +11,4 @@ Conditional code is hard to read and understand, because the reader must hold mo
 
 ## Current Support in reek
 
-`reek` checks for [[Repeated Conditionals]]  and for [[Nil Check]].
+`reek` checks for [[Repeated Conditional]]  and for [[Nil Check]].
