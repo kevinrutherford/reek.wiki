@@ -17,6 +17,7 @@ Reek currently includes checks for the following smells:
 * Low Cohesion, including
   * [[Feature Envy]]
   * [[Utility Function]]
+* [[Module Initialize]]
 * [[Nested Iterators]]
 * [[Prima-Donna-Method]]
 * [[Simulated Polymorphism]], including
