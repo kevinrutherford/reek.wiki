@@ -17,5 +17,4 @@ FeatureEnvy:
 
 The filename can be anything as long as it ends in `.reek`, so you could go with `config.reek` or whatever suits you.
 
-(TODO: Make it clearer how configuration files overlay each other by giving understandable examples.)
 
