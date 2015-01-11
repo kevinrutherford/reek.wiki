@@ -1,4 +1,6 @@
-The `reek` gem provides a Rake task that runs reek on a set of source files. For example, if you include the following in your Rakefile:
+## Introduction
+
+`reek`  provides a Rake task that runs `reek` on a set of source files. In its most simple form you just include something like that in your Rakefile:
 
 ```Ruby
 require 'reek/rake/task'
@@ -8,14 +10,47 @@ Reek::Rake::Task.new do |t|
 end
 ```
 
-This will create a task that can be run with commands such as:
+In its most simple form, that's it.
 
-```Ruby
-rake reek                                # checks for smells in all files lib/**/*.rb
-rake reek REEK_SRC=just_one_file.rb      # checks a single source file
-rake reek REEK_OPTS=-s                   # sorts the report by smell
+When you now run:
+
+```Bash
+rake -T
 ```
 
-The Rake task can be configured by setting its attributes (see the [rdoc](http://rdoc.info/github/troessner/reek) for details).
+you should see
+
+```Bash
+rake reek  # Check for code smells
+```
+
+## Configuration via task
+
+An more sophisticated rake task that would make use of all available configuration options could look like this:
+
+```Ruby
+Reek::Rake::Task.new do |t|
+  t.name          = 'custom_rake' # Whatever name you want. Defaults to "reek".
+  t.config_file   = 'config/config.reek' # Defaults to nothing.
+  t.source_files  = 'vendor/**/*.rb' # Glob pattern to match source files. Defaults to lib/**/*.rb
+  t.reek_opts     = '-U'  # Defaults to ''. You can pass all the options here in that are shown by "reek -h"
+  t.fail_on_error = false # Defaults to true
+  t.verbose       = true  # Defaults to false
+end
+```
+
+## Configuration via environment variables
+
+You can overwrite the following attributes by environment variables:
+
+- "reek_opts" by using REEK_OPTS
+- "config_file" by using REEK_CFG
+- "source_files" by using REEK_SRC
+
+An example rake call using environment variables could look like this:
+
+```Bash
+REEK_CFG="config/custom.reek" REEK_OPTS="-s" rake reek
+```
 
 See also: [[Reek-Driven-Development]]
