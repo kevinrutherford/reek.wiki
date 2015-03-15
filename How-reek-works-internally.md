@@ -1,4 +1,4 @@
-### Using reek via bin/reek:
+**Using reek via bin/reek:**
 
 ```
             [bin/reek]
