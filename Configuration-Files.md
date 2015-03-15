@@ -4,7 +4,7 @@ Configuring `reek` via configuration file is by far the most powerful way.
 
 There are 3 ways of passing `reek` a configuration file:
 
-1. Using the cli "-c" switch (see "Command line interface")
+1. Using the cli "-c" switch (see [[Command Line Options]])
 2. Having a file ending with .reek either in your current working directory or in a parent directory (more on that later)
 3. Having a file ending with .reek in your HOME directory
 
