@@ -101,6 +101,8 @@ Or just run the whole test suite by running
 bundle exec rake
 ```
 
+Then you should read up on how `reek` works internally [here](https://github.com/troessner/reek/wiki/How-reek-works-internally).
+
 From then on continue by following the establish [pull request workflow](https://help.github.com/articles/using-pull-requests/).
 
 ## Output formats
