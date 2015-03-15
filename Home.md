@@ -58,11 +58,11 @@ reek --help
 
 For a summary of those CLI options see [[Command-Line Options]]. 
 
-Apart from that, `reek` offers quite a few ways for configuring it:
+Apart from that, `reek` offers the following ways for configuring it:
 
-* The first thing you probably want to check out are the [[Basic Smell Options]]
+* The first thing you probably want to check out is the configuration via [[Configuration Files]]
+* Basically all smells support the [[Basic Smell Options]]
 * `reek` is not the police. In case you need to suppress a smell warning for whatever reasons have a look at [[Smell Suppression]]
-* Lastly there are a couple of ways to configure `reek` via [[Configuration Files]]
 
 ## Integration
 
