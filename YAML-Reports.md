@@ -16,7 +16,7 @@ All of these fields are grouped into hashes `location`, `smell` and `status` (se
 
 ## Examples
 
-[[Duplication]]:
+Duplication:
 
 <pre>
 - !ruby/object:Reek::SmellWarning 
@@ -54,7 +54,7 @@ All of these fields are grouped into hashes `location`, `smell` and `status` (se
     is_active: true
 </pre>
 
-[[Uncommunicative Name]]:
+[[Uncommunicative Method Name]]:
 
 <pre>
 - !ruby/object:Reek::SmellWarning 
@@ -72,7 +72,7 @@ All of these fields are grouped into hashes `location`, `smell` and `status` (se
     is_active: false
 </pre>
 
-[[Uncommunicative Name]]:
+[[Uncommunicative Variable Name]]:
 
 <pre>
 - !ruby/object:Reek::SmellWarning 
